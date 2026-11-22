@@ -35,6 +35,17 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById('location').textContent = villa.location;
         document.title = villa.name + " - Luxury Rental";
 
+        const mainImg = document.getElementById('main-hero-img');
+        if (mainImg) mainImg.src = `/Images/Thirteen Villas/${villaId}-one.jpg`;
+
+        const galleryImgs = document.querySelectorAll('.hero-gallery-right .gallery-img img');
+        if (galleryImgs.length >= 4) {
+            galleryImgs[0].src = `/Images/Thirteen Villas/${villaId}-two.jpg`;
+            galleryImgs[1].src = `/Images/Thirteen Villas/${villaId}-three.jpg`;
+            galleryImgs[2].src = `/Images/Thirteen Villas/${villaId}-four.jpg`;
+            galleryImgs[3].src = `/Images/Thirteen Villas/${villaId}-five.jpg`;
+        }
+
         if (document.querySelector('[data-icon="save"]')) document.querySelector('[data-icon="save"]').innerHTML = SVG_ICONS.save;
 
         if (document.querySelector('[data-icon="share"]')) document.querySelector('[data-icon="share"]').innerHTML = SVG_ICONS.share;
