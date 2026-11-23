@@ -181,7 +181,9 @@ document.addEventListener('DOMContentLoaded', () => {
             card.innerHTML = `
                 <div class="villa-card__image-wrapper">
 
-                    <img src="${villa.image}" alt="${villa.name}" class="villa-card__image">
+                    <img src="${villa.image}" alt="${villa.name}"  class="villa-card__image"
+                    onerror="if(!this.dataset.retried){this.dataset.retried='1';this.src='/Images/villas/${villa.id}-back.jpg';}">
+                    
                     <div class="villa-card__overlay"></div>
                     <div class="villa-card__badge"><span>From <strong>€${villa.price}</strong> / daily</span></div>
 

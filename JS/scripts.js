@@ -65,6 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 { icon: 'bath', text: `${villa.bathrooms} bathrooms` },
                 { icon: 'size', text: villa.size }
             ];
+
             statsData.forEach(stat => {
                 const span = document.createElement('span');
                 span.className = 'stat-item';
@@ -103,9 +104,12 @@ document.addEventListener("DOMContentLoaded", () => {
             localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
         };
 
+        const saveBtnText = document.getElementById('save-btn-text');
+
         const savedData = getSaved();
         if (savedData[villaId]) {
             saveBtn.classList.add('active');
+            if (saveBtnText) saveBtnText.textContent = 'SAVED';
         }
 
         saveBtn.addEventListener('click', () => {
@@ -113,13 +117,14 @@ document.addEventListener("DOMContentLoaded", () => {
             if (current[villaId]) {
                 delete current[villaId];
                 saveBtn.classList.remove('active');
+                if (saveBtnText) saveBtnText.textContent = 'SAVE';
                 showToast('Removed from Favourites');
             } else {
                 current[villaId] = {
                     id: villaId,
                     name: villa.name,
                     location: villa.location,
-                    category: villa.location,
+                    category: "Villa",
                     price: villa.price.replace('€', ''),
                     image: `/Images/Index/${villaId}-one.jpg`,
                     guests: villa.guests,
@@ -128,6 +133,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     sqm: villa.size.replace('m²', '')
                 };
                 saveBtn.classList.add('active');
+                if (saveBtnText) saveBtnText.textContent = 'SAVED';
                 showToast('Added to Favourites. Check Saved Properties');
             }
             setSaved(current);
@@ -157,7 +163,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         document.getElementById('shareTwitterBtn').addEventListener('click', () => {
-            window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(window.location.href)}&text=Check out ${villa.name}!`, '_blank');
+            window.open(`https://x.com/intent/tweet?url=${encodeURIComponent(window.location.href)}&text=Check out ${villa.name}!`, '_blank');
         });
 
         const mapContainer = document.getElementById('map');
@@ -190,15 +196,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
             function renderCalendar() {
                 const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
                 const month1 = currentDate.getMonth(); const year1 = currentDate.getFullYear();
+
                 const monthName1 = document.getElementById('month-name-1');
+
                 if (monthName1) monthName1.textContent = `${monthNames[month1]} ${year1}`;
+                
                 generateDaysGrid(year1, month1, 'days-grid-1');
 
                 const nextMonthDate = new Date(currentDate.getFullYear(), currentDate.getMonth() + 1, 1);
+
                 const month2 = nextMonthDate.getMonth(); const year2 = nextMonthDate.getFullYear();
+
                 const monthName2 = document.getElementById('month-name-2');
                 if (monthName2) monthName2.textContent = `${monthNames[month2]} ${year2}`;
+
                 generateDaysGrid(year2, month2, 'days-grid-2');
                 updatePriceDisplay();
             }

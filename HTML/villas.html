@@ -4,6 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -48,8 +53,12 @@
                 <h1 id="villa-name">Villa SOHO</h1>
                 <div class="villa-hero-actions">
                     <button class="action-btn" id="save-btn">
-                        SAVE <span class="icon-wrapper" id="save-icon-container" data-icon="save"></span>
+                        <span id="save-btn-text">SAVE</span>
+                        <span class="icon-wrapper" id="save-icon-container" data-icon="save"></span>
                     </button>
+                    <!-- <button class="action-btn" id="save-btn">
+                        SAVE <span class="icon-wrapper" id="save-icon-container" data-icon="save"></span>
+                    </button> -->
                     <button class="action-btn" id="share-btn">
                         SHARE <span class="icon-wrapper" data-icon="share"></span>
                     </button>
@@ -208,6 +217,14 @@
             </div>
         </div>
     </div>
+
+    <section class="home-page-cta-image">
+        <p>
+            Luxury takes many forms nowadays, but one thing <br> doesn't change: luxury is about desire and the ability
+            <br> to
+            create dreams.
+        </p>
+    </section>
 
     <section class="about-us-cta" id="about-us-ctasect">
         <div class="about-us-cta-wrapper">
@@ -404,6 +421,7 @@
         </div>
 
     </footer>
+
 
     <script src="/JS/villas.js"></script>
     <script src="/JS/scripts.js"></script>
