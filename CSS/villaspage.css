@@ -1064,6 +1064,15 @@ li {
     color: white;
 }
 
+.icon-white img {
+    filter: invert(1);
+    transition: opacity 0.2s ease;
+}
+
+.icon-white:hover img {
+    opacity: 0.7;
+}
+
 .contact-form-wrapper {
     width: 100%;
     height: 100%;
@@ -1131,6 +1140,10 @@ li {
 .sendbtn:disabled {
     background-color: rgba(91, 101, 111, 0.4);
     cursor: not-allowed;
+}
+
+.sendbtn:enabled:hover {
+    background-color: blue;
 }
 
 .form {
@@ -1234,159 +1247,6 @@ li {
     line-height: 24px;
 }
 
-.contact-footer-section {
-    background-color: #DFE3E7;
-    max-width: 100%;
-    height: 65vh;
-    /* border: 2px solid green; */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 1px;
-}
-
-.contact-footer-section-wrapper {
-    width: 83%;
-    height: 90%;
-    /* border: 2px dashed navy; */
-    display: flex;
-    flex-direction: column;
-}
-
-/* .contact-footer-section-wrapper-top {
-    width: 100%;
-    height: 50%;
-} */
-
-.contact-footer-section-wrapper-bottom {
-    width: 100%;
-    /* border: 2px solid magenta; */
-    flex: 1;
-    display: flex;
-    justify-content: space-between;
-}
-
-.contact-footer-section-wrapper-bottom-left {
-    width: 60%;
-    height: 100%;
-    /* border: 2px solid gold; */
-    display: flex;
-    flex-direction: column;
-}
-
-.contact-footer-section-wrapper-bottom-right {
-    width: 32%;
-    height: 100%;
-    /* border: 2px solid greenyellow; */
-}
-
-.contact-footer-section-wrapper-bottom-left-top,
-.contact-footer-section-wrapper-bottom-left-middle,
-.contact-footer-section-wrapper-bottom-left-last {
-    width: 100%;
-    /* border: 2px solid indianred; */
-}
-
-.contact-footer-section-wrapper-bottom-left-top {
-    height: 20%;
-    font-family: "Raleway", sans-serif;
-    font-weight: 500;
-    line-height: 24px;
-    letter-spacing: 2px;
-    font-style: medium;
-    font-size: 20px;
-}
-
-.contact-footer-section-wrapper-bottom-left-middle {
-    height: 60%;
-    color: #5B656F;
-    font-weight: 400;
-    font-family: "Raleway", sans-serif;
-    font-size: 18px;
-    line-height: 28px;
-    letter-spacing: 0%;
-}
-
-.contact-footer-section-wrapper-bottom-left-last {
-    flex: 1;
-    display: flex;
-    font-size: 14px;
-    font-weight: 400;
-    font-family: "Raleway", sans-serif;
-}
-
-.contact-footer-section-wrapper-bottom-left-last>div:first-child {
-    align-items: center;
-}
-
-.contact-footer-section-wrapper-bottom-left-last>div {
-    width: 30%;
-    height: 100%;
-    display: flex;
-}
-
-.contact-footer-section-wrapper-bottom-left-last>div:not(:first-child) {
-    /* border: 2px solid red; */
-    align-items: center;
-    justify-content: center;
-}
-
-.contact-footer-section-wrapper-bottom-right {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-.contact-footer-section-wrapper-bottom-right-one>div {
-    width: 100%;
-    flex: 1;
-    /* border: 2px solid blue; */
-}
-
-.contact-footer-section-wrapper-bottom-right-one {
-    height: 60%;
-    /* border: 2px solid mediumaquamarine; */
-    display: flex;
-    flex-direction: column;
-}
-
-.contact-footer-section-wrapper-bottom-right-two {
-    height: 20%;
-    /* border: 2px solid mediumvioletred; */
-    font-family: "Raleway", sans-serif;
-    font-weight: 400;
-    font-style: regular;
-    font-size: 14px;
-    line-height: 24px;
-    letter-spacing: 0%;
-    display: flex;
-    align-items: center;
-}
-
-.contact-footer-section-wrapper-bottom-right-one-top {
-    font-weight: 700;
-    font-family: "Raleway", sans-serif;
-    font-style: bold;
-    font-size: 18px;
-    line-height: 24px;
-    letter-spacing: 0%;
-}
-
-.contact-footer-section-wrapper-bottom-right-one-middle {
-    font-family: "Raleway", sans-serif;
-    font-weight: 500;
-    font-style: medium;
-    font-size: 16px;
-    line-height: 24px;
-    letter-spacing: 0%;
-}
-
-.contact-footer-section-wrapper-bottom-right-one-end {
-    display: flex;
-    align-items: end;
-}
-
-/* Add to bottom of villaspage.css */
 .villas-results__image-wrapper {
     position: relative;
     height: 220px;
