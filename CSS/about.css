@@ -6,15 +6,154 @@
 
 body {
     font-size: 16px;
+    margin: 0;
 }
+
 
 .about-nav-bar {
     width: 100%;
-    height: 80px;
+    max-width: 100%;
     display: flex;
     align-items: center;
     background-color: rgba(128, 128, 128, 1);
-    /* position: sticky; */
+    position: relative;
+    z-index: 999;
+    box-sizing: border-box;
+}
+
+.about-nav-bar-wrapper {
+    width: 100%;
+    min-height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-left: 7%;
+    padding-right: 7%;
+    box-sizing: border-box;
+}
+
+.about-luxury-text-wrapper {
+    width: fit-content;
+    height: fit-content;
+    min-width: 0;
+    display: flex;
+}
+
+.about-luxury-text {
+    font-family: "Raleway", sans-serif;
+    font-size: clamp(1rem, 0.8rem + 1vw, 1.375rem);
+    line-height: 1.5rem;
+    letter-spacing: clamp(0.125rem, 0.1rem + 0.6vw, 0.375rem);
+    font-weight: 500;
+    word-wrap: normal;
+    white-space: nowrap;
+    color: #fff;
+}
+
+.about-navigations-wrapper {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(128, 128, 128, 1);
+    overflow: hidden;
+    max-height: 0;
+    visibility: hidden;
+    transition: max-height 0.3s ease, visibility 0.3s ease;
+    box-sizing: border-box;
+}
+
+.about-navigations-wrapper.is-open {
+    max-height: 70vh;
+    overflow-y: auto;
+    visibility: visible;
+}
+
+.about-navigations {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0 0 0.5rem;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+.about-villas-text {
+    font-family: "Rufina", serif;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+    letter-spacing: 0.0625rem;
+    font-weight: 400;
+    color: #fff;
+}
+
+.about-navigations .about-villas-text a {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 7%;
+}
+
+.no-underline {
+    text-decoration: none;
+    color: #fff;
+}
+
+.about-nav-toggle {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3125rem;
+    flex: 0 0 auto;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.about-nav-toggle span {
+    display: block;
+    width: 1.5rem;
+    height: 0.125rem;
+    border-radius: 0.0625rem;
+    background-color: #fff;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.about-nav-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.about-nav-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.about-nav-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+.about-nav-toggle:focus-visible {
+    outline: 0.125rem solid #fff;
+    outline-offset: 0.125rem;
+}
+
+/* .about-nav-bar {
+    max-width: 100%;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 1);
 }
 
 .about-nav-bar-wrapper {
@@ -23,7 +162,6 @@ body {
     padding-left: 7%;
     padding-right: 7%;
     justify-content: space-between;
-    /* position: sticky; */
 }
 
 .about-luxury-text-wrapper {
@@ -34,9 +172,9 @@ body {
 
 .about-luxury-text {
     font-family: "Raleway", sans-serif;
-    font-size: 22px;
-    line-height: 24px;
-    letter-spacing: 6px;
+    font-size: 1.375rem;
+    line-height: 1.5rem;
+    letter-spacing: 0.375rem;
     font-weight: 500;
     word-wrap: normal;
     color: white;
@@ -48,7 +186,7 @@ body {
 
 .about-navigations {
     display: flex;
-    gap: 50px;
+    gap: 3.125rem;
 }
 
 li {
@@ -57,9 +195,9 @@ li {
 
 .about-villas-text {
     font-family: "Rufina", serif;
-    font-size: 18px;
-    line-height: 24px;
-    letter-spacing: 1px;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+    letter-spacing: 0.0625rem;
     font-weight: 400;
     color: white;
 }
@@ -67,11 +205,78 @@ li {
 .no-underline {
     text-decoration: none;
     color: white;
-}
+} */
 
 .about-us-hero {
     width: 100%;
-    /* border: 2px solid red; */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    box-sizing: border-box;
+}
+
+.about-us-hero-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.about-us-hero-left-nest,
+.about-us-hero-right-nest {
+    display: flex;
+    width: 100%;
+}
+
+.about-us-hero-left-nest {
+    aspect-ratio: 4 / 3;
+    border-bottom-right-radius: 4rem;
+    border-top-right-radius: 0.5rem;
+    border-top-left-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+}
+
+.about-us-hero-left-nest img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-bottom-right-radius: 4rem;
+    border-top-right-radius: 0.5rem;
+    border-top-left-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+    max-width: 100%;
+}
+
+.about-us-hero-right-nest {
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.about-us-hero-right-nest-top {
+    font-size: clamp(2rem, 8vw, 2.5rem);
+    font-family: "Rufina", serif;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.about-us-hero-right-nest-down {
+    font-family: "Raleway", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.about-us-hero-right-nest-down br {
+    display: none;
+}
+
+/* .about-us-hero {
+    width: 100%;
     height: 100vh;
     display: flex;
     justify-content: center;
@@ -81,7 +286,6 @@ li {
 .about-us-hero-wrapper {
     width: 83%;
     height: 70vh;
-    /* border: 2px solid green; */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -92,15 +296,14 @@ li {
 .about-us-hero-right-nest {
     display: flex;
     width: 47%;
-    height: 69.5vh;
-    /* border: 1px solid orange; */
+    height: 70vh;
 }
 
 .about-us-hero-left-nest {
-    border-bottom-right-radius: 80px;
-    border-top-right-radius: 8px;
-    border-top-left-radius: 8px;
-    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 5rem;
+    border-top-right-radius: 0.5rem;
+    border-top-left-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
     display: flex;
 }
 
@@ -108,10 +311,10 @@ li {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-bottom-right-radius: 80px;
-    border-top-right-radius: 8px;
-    border-top-left-radius: 8px;
-    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 5rem;
+    border-top-right-radius: 0.5rem;
+    border-top-left-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
 }
 
 .about-us-hero-right-nest {
@@ -120,22 +323,266 @@ li {
 }
 
 .about-us-hero-right-nest-top {
-    font-size: 28px;
+    font-size: 1.75rem;
     font-family: "Rufina", serif;
     font-weight: 700;
 }
 
 .about-us-hero-right-nest-down {
     font-family: "Raleway", sans-serif;
-    font-size: 14px;
-    line-height: 32px;
+    font-size: 0.875rem;
+    line-height: 2rem;
+} */
 
-}
 
 .about-us-main-content-area {
     width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.about-us-main-content-area-wrapper {
+    width: 88%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.about-us-main-content-area-left-top {
+    font-family: "Rufina", serif;
+    text-align: center;
+    font-size: clamp(1.5rem, 6vw, 1.75rem);
+}
+
+.about-us-main-content-area-left-top h1 {
+    margin: 0;
+}
+
+.about-us-main-content-area-right {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1.1;
+}
+
+.imageleft {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 55%;
+    height: 75%;
+    object-fit: cover;
+    border: 0.375rem solid #ffffff;
+    border-bottom-left-radius: 3.75rem;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.imageright {
+    position: absolute;
+    top: 12%;
+    right: 0;
+    width: 75%;
+    height: 92%;
+    object-fit: cover;
+    border-top-right-radius: 3.75rem;
+    z-index: 1;
+}
+
+.about-us-main-content-area-left-middle {
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.8;
+    letter-spacing: 0;
+    font-family: "Raleway", sans-serif;
+}
+
+.about-us-main-content-area-left-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.75rem 1rem;
+    text-align: center;
+    background-color: #DFE3E7;
+    font-family: "Rufina", serif;
+}
+
+.about-us-main-content-area-left-bottom p {
+    margin: 0;
+}
+
+/* THREE MOBILE SCREENS AND 1440PX AND 2560PX WORKING BUT 1024PX AND TABLET NOT WORKING */
+
+/* .about-us-main-content-area {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.about-us-main-content-area-wrapper {
+    width: 88%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.about-us-main-content-area-left-top {
+    font-family: "Rufina", serif;
+    text-align: center;
+    font-size: clamp(1.5rem, 6vw, 1.75rem);
+}
+
+.about-us-main-content-area-left-top h1 {
+    margin: 0;
+}
+
+.about-us-main-content-area-right {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1.1;
+}
+
+.imageleft {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 55%;
+    height: 75%;
+    object-fit: cover;
+    border: 0.375rem solid #ffffff;
+    border-bottom-left-radius: 3.75rem;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.imageright {
+    position: absolute;
+    top: 12%;
+    right: 0;
+    width: 75%;
+    height: 92%;
+    object-fit: cover;
+    border-top-right-radius: 3.75rem;
+    z-index: 1;
+}
+
+.about-us-main-content-area-left-middle {
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.8;
+    letter-spacing: 0;
+    font-family: "Raleway", sans-serif;
+}
+
+.about-us-main-content-area-left-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.75rem 1rem;
+    text-align: center;
+    background-color: #DFE3E7;
+    font-family: "Rufina", serif;
+}
+
+.about-us-main-content-area-left-bottom p {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .about-us-main-content-area {
+        padding: 3rem 0;
+    }
+
+    .about-us-main-content-area-wrapper {
+        width: 86%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto 1fr auto;
+        gap: 1.25rem 2.5rem;
+    }
+
+    .about-us-main-content-area-left-top {
+        grid-column: 1;
+        grid-row: 1;
+        text-align: left;
+    }
+
+    .about-us-main-content-area-left-middle {
+        grid-column: 1;
+        grid-row: 2;
+        font-size: 0.9375rem;
+        line-height: 1.6;
+    }
+
+    .about-us-main-content-area-left-bottom {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    .about-us-main-content-area-right {
+        grid-column: 2;
+        grid-row: 1 / 4;
+        height: 100%;
+        aspect-ratio: auto;
+        min-height: 400px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .about-us-main-content-area {
+        height: 100vh;
+        padding: 0;
+        align-items: center;
+    }
+
+    .about-us-main-content-area-wrapper {
+        width: 83%;
+        height: 84.5vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 12% 82% 6%;
+        gap: 0;
+    }
+
+    .about-us-main-content-area-left-top {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 1.75rem;
+    }
+
+    .about-us-main-content-area-left-middle {
+        grid-column: 1;
+        grid-row: 2;
+        font-size: 0.875rem;
+        line-height: 2rem;
+        overflow-y: auto 
+    }
+
+    .about-us-main-content-area-left-bottom {
+        grid-column: 1;
+        grid-row: 3;
+        min-height: 0;
+        padding: 0;
+    }
+
+    .about-us-main-content-area-right {
+        grid-column: 2;
+        grid-row: 1 / 4;
+        height: 100%;
+        min-height: 0;
+    }
+} */
+
+
+
+/* MY ORIGINAL CODE */
+
+/* .about-us-main-content-area {
+    width: 100%;
     height: 100vh;
-    /* border: 2px solid gold; */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -145,7 +592,6 @@ li {
     width: 83%;
     height: 90vh;
     display: flex;
-    /* border: 2px solid violet; */
 }
 
 .about-us-main-content-area-left,
@@ -168,14 +614,14 @@ li {
 .about-us-main-content-area-left-top {
     height: 12%;
     font-family: "Rufina", serif;
-    font-size: 28px;
+    font-size: 1.75rem;
 }
 
 .about-us-main-content-area-left-middle {
     height: 82%;
     font-weight: 500;
-    font-size: 14px;
-    line-height: 32px;
+    font-size: 0.875rem;
+    line-height: 2rem;
     letter-spacing: 0%;
     font-family: "Raleway", sans-serif;
 }
@@ -200,9 +646,9 @@ li {
     width: 55%;
     height: 75%;
     object-fit: cover;
-    border-bottom-left-radius: 60px;
+    border-bottom-left-radius: 3.75rem;
     z-index: 2;
-    border: 6px solid #ffffff;
+    border: 0.375rem solid #ffffff;
 }
 
 .imageright {
@@ -212,9 +658,9 @@ li {
     width: 75%;
     height: 92%;
     object-fit: cover;
-    border-top-right-radius: 60px;
+    border-top-right-radius: 3.75rem;
     z-index: 1;
-}
+} */
 
 .about-us-cta {
     width: 100%;
@@ -677,4 +1123,206 @@ li {
 
 .contact-footer-section-wrapper-bottom-left-last>div>a:hover {
     color: blue;
+}
+
+/* MEDIA QUERIES */
+
+/* NAV BAR */
+
+@media (min-width: 769px) {
+
+    .about-nav-bar {
+        height: 5rem;
+    }
+
+    .about-nav-bar-wrapper {
+        min-height: 0;
+        gap: 0;
+    }
+
+    .about-luxury-text {
+        font-size: 1.375rem;
+        letter-spacing: 0.375rem;
+    }
+
+    .about-navigations-wrapper {
+        position: static;
+        width: auto;
+        max-height: none;
+        overflow: visible;
+        visibility: visible;
+        background-color: transparent;
+        transition: none;
+    }
+
+    .about-navigations {
+        flex-direction: row;
+        width: auto;
+        gap: 3.125rem;
+        padding: 0;
+    }
+
+    .about-navigations .about-villas-text a {
+        min-height: 0;
+        padding: 0;
+    }
+
+    .about-nav-toggle {
+        display: none;
+    }
+}
+
+/* HERO */
+
+@media (min-width: 768px) {
+    .about-us-hero-wrapper {
+        width: 99%;
+        max-width: 56.25rem;
+    }
+
+    .about-us-hero-right-nest-top {
+        font-size: clamp(2.5rem, 5vw, 3.5rem);
+    }
+
+    .about-us-hero-right-nest-down {
+        font-size: 1.125rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .about-us-hero {
+        padding: 4rem 0;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .about-us-hero-wrapper {
+        width: 90%;
+        max-width: 150rem;
+        flex-direction: row;
+        gap: 5%;
+        height: auto;
+        min-height: 70vh;
+        align-items: stretch;
+    }
+
+    .about-us-hero-left-nest,
+    .about-us-hero-right-nest {
+        width: 47%;
+        height: auto;
+    }
+
+    .about-us-hero-left-nest {
+        aspect-ratio: 4 / 4.5;
+        aspect-ratio: auto;
+        border-bottom-right-radius: 5rem;
+    }
+
+    .about-us-hero-left-nest img {
+        border-bottom-right-radius: 5rem;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .about-us-hero-right-nest {
+        gap: 0;
+        justify-content: flex-start;
+    }
+
+    .about-us-hero-right-nest-top {
+        font-size: clamp(1.75rem, 1.2vw, 4rem);
+        text-align: left;
+        line-height: normal;
+    }
+
+    .about-us-hero-right-nest-down {
+        font-size: 0.875rem;
+        line-height: 2rem;
+    }
+
+    .about-us-hero-right-nest-down br {
+        display: block;
+    }
+}
+
+/* MAIN CONTENT AREA */
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+    .about-us-main-content-area {
+        padding: 3rem 0;
+    }
+
+    .about-us-main-content-area-wrapper {
+        width: 86%;
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .about-us-main-content-area-left-top {
+        font-size: 2.25rem;
+    }
+
+    .about-us-main-content-area-left-middle {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    .about-us-main-content-area-right {
+        height: auto;
+        aspect-ratio: 1 / 1.1;
+    }
+}
+
+@media (min-width: 1024px) {
+    .about-us-main-content-area {
+        height: 100vh;
+        padding: 0;
+        align-items: center;
+    }
+
+    .about-us-main-content-area-wrapper {
+        width: 83%;
+        height: 84.5vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 12% 82% 6%;
+        gap: 0;
+    }
+
+    .about-us-main-content-area-left-top {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 1.75rem;
+        text-align: left;
+    }
+
+    .about-us-main-content-area-left-middle {
+        grid-column: 1;
+        grid-row: 2;
+        font-size: 0.875rem;
+        line-height: 2rem;
+        overflow-y: auto;
+        scrollbar-width: none;
+    }
+
+    .about-us-main-content-area-left-middle::-webkit-scrollbar {
+        display: none;
+    }
+
+    .about-us-main-content-area-left-bottom {
+        grid-column: 1;
+        grid-row: 3;
+        min-height: 0;
+        padding: 0;
+    }
+
+    .about-us-main-content-area-right {
+        grid-column: 2;
+        grid-row: 1 / 4;
+        height: 100%;
+        min-height: 0;
+    }
 }

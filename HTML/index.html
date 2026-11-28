@@ -1245,7 +1245,7 @@
 
                         <div class="contact-form-middle">
 
-                            <form class="form" autocomplete="on">
+                            <form id="letsconnectform" action="https://formspree.io/f/xbgowerl" method="POST" autocomplete="on">
 
                                 <div class="form-row">
 
@@ -1279,14 +1279,15 @@
 
                                 </div>
 
-                            </form>
+                                <input type="hidden" name="_next" value="http://127.0.0.1:5500/thank-you.html">
 
+                            </form>
 
                         </div>
 
                         <div class="contact-form-bottom">
 
-                            <button type="submit" class="sendbtn" id="submitBtn" disabled>SEND</button>
+                            <button type="submit" form="letsconnectform" class="sendbtn" id="submitBtn" disabled>SEND</button>
 
                         </div>
 
