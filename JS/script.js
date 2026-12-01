@@ -1,4 +1,60 @@
 document.addEventListener("DOMContentLoaded", () => {
+  const hamburger = document.querySelector(".hamburger-menu");
+  const navWrapper = document.querySelector(".navigations-wrapper");
+  const navLinks = document.querySelectorAll(".navigations a");
+
+  if (hamburger && navWrapper) {
+    hamburger.addEventListener("click", () => {
+      const isExpanded = hamburger.getAttribute("aria-expanded") === "true";
+      hamburger.setAttribute("aria-expanded", !isExpanded);
+      hamburger.classList.toggle("active");
+      navWrapper.classList.toggle("active");
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        hamburger.setAttribute("aria-expanded", "false");
+        hamburger.classList.remove("active");
+        navWrapper.classList.remove("active");
+      });
+    });
+  }
+});
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  const backToTopBtn = document.getElementById("backToTop");
+
+  if (backToTopBtn) {
+    const handleScroll = () => {
+      const scrollTop = window.scrollY;
+      const docHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+      if (docHeight <= 0) return;
+
+      const scrollPercent = (scrollTop / docHeight) * 100;
+
+      if (scrollPercent >= 30) {
+        backToTopBtn.classList.add("show");
+      } else {
+        backToTopBtn.classList.remove("show");
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    });
+  }
+});
+
+
+document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".villa-card__dot[data-image]").forEach((dot) => {
     const preloadImg = new Image();
     preloadImg.src = dot.getAttribute("data-image");
