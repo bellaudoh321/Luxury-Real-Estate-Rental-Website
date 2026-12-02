@@ -4,6 +4,12 @@
     box-sizing: border-box;
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
     font-size: 16px;
 }
@@ -13,6 +19,15 @@ button {
     border: none;
     padding: 0;
     cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
 }
 
 .about-nav-bar {
@@ -153,69 +168,10 @@ li {
     outline-offset: 0.125rem;
 }
 
-/* .contact-nav-bar {
-    width: 100%;
-    height: 80px;
-    display: flex;
-    align-items: center;
-    background-color: rgba(128, 128, 128, 1);
-}
-
-.contact-nav-bar-wrapper {
-    width: 100%;
-    display: flex;
-    padding-left: 7%;
-    padding-right: 7%;
-    justify-content: space-between;
-}
-
-.contact-luxury-text-wrapper {
-    width: fit-content;
-    height: fit-content;
-    display: flex;
-}
-
-.contact-luxury-text {
-    font-family: "Raleway", sans-serif;
-    font-size: 22px;
-    line-height: 24px;
-    letter-spacing: 6px;
-    font-weight: 500;
-    word-wrap: normal;
-    color: white;
-}
-
-.contact-navigations-wrapper {
-    display: flex;
-}
-
-.contact-navigations {
-    display: flex;
-    gap: 50px;
-}
-
-li {
-    list-style: none;
-}
-
-.contact-villas-text {
-    font-family: "Rufina", serif;
-    font-size: 18px;
-    line-height: 24px;
-    letter-spacing: 1px;
-    font-weight: 400;
-    color: white;
-}
-
-.no-underline {
-    text-decoration: none;
-    color: white;
-} */
-
 .contact-section {
     position: relative;
     overflow: hidden;
-    padding: 100px 20px;
+    padding: clamp(3rem, 8vw, 6.25rem) 1rem;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -234,7 +190,7 @@ li {
     background-image:
         linear-gradient(135deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 60%),
         linear-gradient(315deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 60%);
-    filter: blur(250px);
+    filter: blur(15.625rem);
     background-color: #ffffff;
 }
 
@@ -245,13 +201,19 @@ li {
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    gap: 40px;
+    gap: clamp(2rem, 5vw, 2.5rem);
     width: 100%;
 }
 
+.contact-hero-wrapper-top {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
 .contact-hero-wrapper-top-text-one {
-    font-size: 60px;
-    line-height: 72px;
+    font-size: clamp(2.5rem, 5vw, 3.75rem);
+    line-height: 1.2;
     font-family: "Rufina", serif;
     font-weight: 700;
     text-align: center;
@@ -260,49 +222,52 @@ li {
 
 .contact-hero-wrapper-top-text-two {
     font-weight: 400;
-    font-size: 24px;
-    line-height: 40px;
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    line-height: 1.5;
     font-family: "Raleway", sans-serif;
     text-align: center;
     margin: 0;
 }
 
 .contact-hero-wrapper-bottom {
-    max-width: 1100px;
+    max-width: 68.75rem;
     width: 100%;
-    min-height: 450px;
     display: flex;
+    flex-direction: column;
 }
 
 .contact-hero-wrapper-bottom-left-box {
-    width: 50%;
+    width: 100%;
     display: flex;
-    border-bottom-left-radius: 80px;
+    border-top-left-radius: 5rem;
+    overflow: hidden;
+    flex-grow: 1;
 }
 
 .contact-hero-wrapper-bottom-left-box-image {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-bottom-left-radius: 80px;
+    aspect-ratio: 4 / 5;
 }
 
 .contact-hero-wrapper-bottom-right-box {
-    width: 50%;
+    width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 60px;
+    gap: clamp(2rem, 5vw, 3.75rem);
     align-items: center;
     justify-content: center;
-    border-top-right-radius: 80px;
+    border-bottom-right-radius: 5rem;
     background-color: rgba(245, 243, 241, 1);
-    padding: 40px 20px;
+    padding: 2.5rem 1.5rem;
 }
 
 .contact-hero-wrapper-bottom-right-box-holder {
     display: flex;
     flex-direction: column;
-    gap: 50px;
+    gap: clamp(1.5rem, 4vw, 3.125rem);
+    width: 100%;
 }
 
 .contact-hero-wrapper-bottom-right-box-nest-top {
@@ -310,7 +275,7 @@ li {
     flex-direction: column;
     width: fit-content;
     height: fit-content;
-    gap: 20px;
+    gap: 1.25rem;
 }
 
 .contact-hero-wrapper-bottom-right-box-nest-top-up {
@@ -319,11 +284,11 @@ li {
 
 .contact-hero-connect-text {
     font-family: "Rufina", serif;
-    font-style: bold;
     font-weight: 700;
-    font-size: 52px;
-    line-height: 64px;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.2;
     letter-spacing: 1px;
+    margin: 0;
 }
 
 .contact-hero-wrapper-bottom-right-box-nest-top-down {
@@ -334,19 +299,20 @@ li {
     font-family: "Rufina", serif;
     color: rgba(24, 29, 36, 1);
     font-weight: 700;
-    font-size: 18px;
-    line-height: 24px;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
     letter-spacing: 1px;
 }
 
 .contact-info {
     font-family: "Rufina", serif;
-    font-size: 18px;
-    line-height: 24px;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
 }
 
 .contact-item {
     margin: 0 0 0.8em 0;
+    word-break: break-word;
 }
 
 .contact-item:last-child {
@@ -356,61 +322,77 @@ li {
 .number-text {
     font-family: "Raleway", sans-serif;
     font-weight: 400;
-    font-style: regular;
-    font-size: 18px;
-    line-height: 24px;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
     letter-spacing: 1px;
 }
 
 .info-text {
     font-family: "Rufina", serif;
     font-weight: 400;
-    font-style: regular;
-    font-size: 18px;
-    line-height: 24px;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
     letter-spacing: 1px;
 }
 
 .address-line {
-    padding-left: 4.4em;
+    padding-left: clamp(3.5rem, 12vw, 4.4em);
     font-family: "Raleway", sans-serif;
     font-weight: 400;
-    font-style: regular;
-    font-size: 18px;
-    line-height: 24px;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
     letter-spacing: 1px;
 }
 
-.contact-hero-wrapper-bottom-right-box-nest-bottom {
+.contact-section .contact-hero-wrapper-bottom-right-box-nest-bottom {
     display: flex;
-    width: 250px;
-    height: 35px;
+    width: 100%;
+    max-width: 15.625rem;
+    height: auto;
 }
 
 .contact-hero-svg-wrapper {
     display: flex;
-    gap: 20px;
+    gap: 1rem;
+    justify-content: center;
+    width: 100%;
 }
 
 .svg-holder {
     display: flex;
-    width: 27px;
-    height: 27px;
+    width: 2.75rem;
+    height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.svg-holder button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
 }
 
 .svg-holder img {
-    width: 100%;
-    height: 100%;
+    width: 1.6875rem;
+    height: 1.6875rem;
     object-fit: contain;
+}
+
+li {
+    list-style: none;
 }
 
 .contact-faq {
     width: 100%;
-    height: 135vh;
-    gap: 95px;
+    min-height: 100vh;
     background-color: rgb(252, 252, 252);
-    /* border: 2px solid red; */
-    /* padding-bottom: 250px; */
+    padding-bottom: 3rem;
 }
 
 .contact-faq-wrapper {
@@ -419,67 +401,65 @@ li {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 50px;
-    padding-top: 45px;
+    gap: clamp(2rem, 5vw, 3.125rem);
+    padding-top: clamp(2rem, 5vw, 2.8125rem);
 }
 
 .contact-faq-top {
-    width: fit-content;
+    width: 90%;
+    max-width: fit-content;
     height: fit-content;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 20px;
+    gap: 1.25rem;
 }
 
 .contact-faq-top-up-text {
     font-family: "Rufina", serif;
     text-align: center;
-    font-size: 36px;
+    font-size: clamp(2rem, 4vw, 2.25rem);
     font-weight: 700;
-    line-height: 64px;
+    line-height: 1.2;
     letter-spacing: 1px;
-    font-style: bold;
+}
+
+.contact-faq-top-up-text h2 {
+    margin: 0;
 }
 
 .contact-faq-top-down-text {
     font-family: "Raleway", sans-serif;
-    font-style: medium;
     font-weight: 500;
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     text-align: center;
+}
+
+.contact-faq-top-down-text p {
+    margin: 0;
 }
 
 .contact-faq-bottom {
     display: flex;
+    flex-direction: column;
     width: 90%;
     height: fit-content;
-    gap: 20px;
+    gap: 2rem;
     align-items: flex-start;
-}
-
-.contact-faq-bottom-left {
-    display: flex;
-    height: fit-content;
-    width: 50%;
 }
 
 .contact-faq-bottom-left,
 .contact-faq-bottom-right {
-    flex: 1;
-    min-width: 0;
-}
-
-.contact-faq-bottom-right {
-    width: 50%;
+    width: 100%;
     display: flex;
     height: fit-content;
+    min-width: 0;
 }
 
 .faq-container {
     width: 100%;
-    max-width: 800px;
+    max-width: 50rem;
     margin: 0 auto;
     font-family: "Raleway", sans-serif;
     color: #333;
@@ -493,15 +473,16 @@ li {
     width: 100%;
     display: flex;
     align-items: flex-start;
-    gap: 16px;
-    padding: 24px 0;
+    gap: 1rem;
+    padding: 1.5rem 0;
     background: none;
     border: none;
     cursor: pointer;
     text-align: left;
-    font-size: 16px;
+    font-size: 1rem;
     color: #333;
     transition: color 0.2s ease;
+    min-height: 2.75rem;
 }
 
 .faq-question:hover {
@@ -515,7 +496,7 @@ li {
     color: #888;
     transition: transform 0.3s ease, color 0.3s ease;
     flex-shrink: 0;
-    margin-top: 2px;
+    margin-top: 0.125rem;
 }
 
 .faq-item.active .faq-icon {
@@ -541,87 +522,68 @@ li {
 .faq-answer {
     overflow: hidden;
     color: #666;
-    font-size: 15px;
+    font-size: 1rem;
     line-height: 1.6;
+    min-height: 0;
 }
 
 .faq-answer p,
 .faq-answer ul,
 .faq-answer ol {
     margin-top: 0;
-    margin-bottom: 16px;
+    margin-bottom: 1rem;
 }
 
 .faq-answer ul,
 .faq-answer ol {
-    padding-left: 20px;
+    padding-left: 1.25rem;
 }
 
 .faq-answer>*:last-child {
-    margin-bottom: 24px;
-}
-
-.contact-section-down {
-    width: 100%;
-    border: 2px solid brown;
-}
-
-.contact-form-wrapper {
-    width: 100%;
-    height: 100vh;
-    /* border: 2px solid black; */
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    margin-bottom: 1.5rem;
 }
 
 .form-overlap-wrapper {
     width: 100%;
-    height: 120vh;
-    /* border: 2px solid blue; */
-    /* margin-top: 20px; */
-    /* margin-bottom: 20px; */
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    /* position: relative;
-    z-index: 10;
-    margin-top: -120px; */
-    /* margin-bottom: -150px; */
+    padding: 2rem 1rem;
 }
 
 .contact-form {
-    width: 85%;
+    width: 100%;
     height: fit-content;
-    background-color: rgba(255, 255, 255, 1);
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
-    border-bottom-left-radius: 8px;
-    border-bottom-right-radius: 80px;
+    background-color: #FFFFFF;
+    border-radius: 0.5rem 0.5rem 2.5rem 0.5rem;
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    padding: 70px 0px 0px 70px;
-    background-color: #FFFFFF;
+    gap: 0.625rem;
+    padding: 2.5rem 1.5rem;
     border: 2px solid black;
 }
 
 .contact-form-top,
 .contact-form-middle,
 .contact-form-bottom {
-    width: 90%;
-    /* height: 20vh; */
+    width: 100%;
     height: auto;
 }
 
 .contact-form-bottom {
-    padding-bottom: 50px;
+    padding-bottom: 1.5rem;
 }
 
 .contact-form-top {
-    font-size: 36px;
+    font-size: clamp(2rem, 5vw, 2.25rem);
     font-weight: 700;
     font-family: "Rufina", serif;
+    line-height: 1.2;
+}
+
+.contact-form-top h2 {
+    margin: 0;
 }
 
 .contact-form-middle {
@@ -630,17 +592,15 @@ li {
 
 .sendbtn {
     background-color: rgba(91, 101, 111, 1);
-    width: 137px;
-    height: 48px;
-    margin-top: 30px;
-    padding: 12px 20px 12px 20px;
-    border-top-right-radius: 10px;
-    border-bottom-right-radius: 10px;
-    border-bottom-left-radius: 10px;
-    color: rgba(255, 255, 255, 1);
-    font-size: 16px;
+    width: 100%;
+    height: 3rem;
+    margin-top: 1.875rem;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0 0.625rem 0.625rem 0.625rem;
+    color: #FFFFFF;
+    font-size: 1rem;
     font-family: "Raleway", sans-serif;
-    line-height: 24px;
+    line-height: 1.5rem;
     font-weight: 600;
 }
 
@@ -655,51 +615,49 @@ li {
 
 .form {
     width: 100%;
-    max-width: 900px;
+    max-width: 56.25rem;
 }
 
 .form-row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    margin-bottom: 30px;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
 }
 
 .input-wrapper {
     position: relative;
     width: 100%;
+    padding-top: 1.125rem;
+}
+
+.input-wrapper input,
+.input-wrapper textarea {
+    width: 100%;
+    padding: 0 0 0.5rem 0;
+    border: none;
+    border-bottom: 1px solid #888;
+    outline: none;
+    font-size: 1rem;
+    background: transparent;
+    color: #333;
 }
 
 .input-wrapper input {
-    width: 100%;
-    padding: 0 0 8px 0;
-    border: none;
-    border-bottom: 1px solid #888;
-    outline: none;
-    font-size: 16px;
-    background: transparent;
-    color: #333;
+    min-height: 2.75rem;
 }
 
 .input-wrapper textarea {
-    width: 100%;
-    padding: 0 0 8px 0;
-    border: none;
-    border-bottom: 1px solid #888;
-    outline: none;
-    font-size: 16px;
-    background: transparent;
     resize: vertical;
-    min-height: 60px;
-    color: #333;
+    min-height: 3.75rem;
 }
 
 .input-wrapper label {
     position: absolute;
-    top: 0;
+    top: 1.125rem;
     left: 0;
     color: #777;
-    font-size: 16px;
+    font-size: 1rem;
     transition: 0.2s ease all;
     pointer-events: none;
 }
@@ -708,8 +666,8 @@ li {
 .input-wrapper input:not(:placeholder-shown)~label,
 .input-wrapper textarea:focus~label,
 .input-wrapper textarea:not(:placeholder-shown)~label {
-    top: -18px;
-    font-size: 12px;
+    top: 0;
+    font-size: 0.75rem;
     color: #888;
 }
 
@@ -720,22 +678,27 @@ li {
 
 .checkbox-group {
     display: flex;
-    align-items: center;
-    font-size: 14px;
+    align-items: flex-start;
+    font-size: 0.875rem;
     color: #555;
-    margin-top: 10px;
+    margin-top: 1rem;
+    gap: 0.5rem;
+    min-height: 2.75rem;
 }
 
 .checkbox-group input[type="checkbox"] {
-    margin-right: 10px;
+    margin-top: 0.25rem;
     cursor: pointer;
     accent-color: #555;
-    width: 16px;
-    height: 16px;
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
 }
 
 .checkbox-group label {
     cursor: pointer;
+    padding: 0.5rem 0;
+    margin: -0.5rem 0;
 }
 
 .checkbox-group a {
@@ -749,9 +712,9 @@ li {
 
 .label-text {
     font-family: "Raleway", sans-serif;
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: 500;
-    line-height: 24px;
+    line-height: 1.5rem;
 }
 
 .contact-footer-section {
@@ -905,17 +868,6 @@ li {
     color: blue;
 }
 
-button {
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: pointer;
-}
-
-a {
-    text-decoration: none;
-}
-
 /* MEDIA QUERIES */
 
 /* NAV BAR */
@@ -962,6 +914,92 @@ a {
         display: none;
     }
 }
+
+/* CONTACT SECTION */
+
+@media (min-width: 768px) {
+    .contact-hero-wrapper-bottom {
+        flex-direction: row;
+        min-height: 28.125rem;
+    }
+
+    .contact-hero-wrapper-bottom-left-box {
+        width: 50%;
+        border-radius: 0 0 0 5rem;
+    }
+
+    .contact-hero-wrapper-bottom-left-box-image {
+        aspect-ratio: auto;
+    }
+
+    .contact-hero-wrapper-bottom-right-box {
+        width: 50%;
+        border-radius: 0 5rem 0 0;
+        padding: 2.5rem 1.25rem;
+    }
+
+    .contact-hero-svg-wrapper {
+        justify-content: flex-start;
+    }
+}
+
+/* FAQ */
+
+@media (min-width: 768px) {
+    .contact-faq {
+        min-height: 100vh;
+    }
+
+    .contact-faq-bottom {
+        flex-direction: row;
+        gap: 1.25rem;
+    }
+
+    .contact-faq-bottom-left,
+    .contact-faq-bottom-right {
+        width: 50%;
+        flex: 1;
+    }
+}
+
+/* CONTACT FORM */
+
+@media (min-width: 768px) {
+    .form-overlap-wrapper {
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+        padding: 0;
+    }
+
+    .contact-form {
+        width: 85%;
+        border-radius: 0.5rem 0.5rem 5rem 0.5rem;
+        padding: 4.375rem 0 0 4.375rem;
+        gap: 0.625rem;
+    }
+
+    .contact-form-top,
+    .contact-form-middle,
+    .contact-form-bottom {
+        width: 90%;
+    }
+
+    .contact-form-bottom {
+        padding-bottom: 3.125rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+        margin-bottom: 1.875rem;
+    }
+
+    .sendbtn {
+        width: 8.5625rem;
+    }
+}
+
+/* FOOTER */
 
 @media (min-width: 768px) {
     .contact-footer-section {
