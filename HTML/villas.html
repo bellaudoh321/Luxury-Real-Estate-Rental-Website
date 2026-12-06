@@ -28,23 +28,69 @@
 
 <body>
 
-    <section class="contact-nav-bar">
-        <div class="contact-nav-bar-wrapper">
-            <div class="contact-luxury-text-wrapper">
-                <p class="contact-luxury-text">
+<!--     <section class="contact-nav-bar">
+    <div class="contact-nav-bar-wrapper">
+        <div class="contact-luxury-text-wrapper">
+            <p class="contact-luxury-text">
+                <a href="/HTML/index.html" class="no-underline">LUXURY RENTALS</a>
+            </p>
+        </div>
+        <div class="contact-navigations-wrapper">
+            <ul class="contact-navigations">
+                <li class="contact-villas-text"><a href="/HTML/villaspage.html" class="no-underline">VILLAS</a></li>
+                <li class="contact-villas-text"><a href="/HTML/about.html" class="no-underline">ABOUT US</a></li>
+                <li class="contact-villas-text"><a href="/HTML/contact.html" class="no-underline">CONTACT</a></li>
+                <li class="contact-villas-text"><a href="/HTML/saved-properties.html" class="no-underline">SAVED</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section> -->
+
+    <section class="about-nav-bar">
+
+        <div class="about-nav-bar-wrapper">
+
+            <div class="about-luxury-text-wrapper">
+
+                <p class="about-luxury-text">
                     <a href="/HTML/index.html" class="no-underline">LUXURY RENTALS</a>
                 </p>
+
             </div>
-            <div class="contact-navigations-wrapper">
-                <ul class="contact-navigations">
-                    <li class="contact-villas-text"><a href="/HTML/villaspage.html" class="no-underline">VILLAS</a></li>
-                    <li class="contact-villas-text"><a href="/HTML/about.html" class="no-underline">ABOUT US</a></li>
-                    <li class="contact-villas-text"><a href="/HTML/contact.html" class="no-underline">CONTACT</a></li>
-                    <li class="contact-villas-text"><a href="/HTML/saved-properties.html" class="no-underline">SAVED</a>
+
+            <button class="about-nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="about-navigations-panel">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="about-navigations-wrapper">
+
+                <ul class="about-navigations">
+
+                    <li class="about-villas-text">
+                        <a href="/HTML/villaspage.html" class="no-underline">VILLAS</a>
                     </li>
+
+                    <li class="about-villas-text">
+                        <a href="/HTML/about.html" class="no-underline">ABOUT US</a>
+                    </li>
+
+                    <li class="about-villas-text">
+                        <a href="/HTML/contact.html" class="no-underline">CONTACT</a>
+                    </li>
+                    
+                    <li class="about-villas-text"><a href="/HTML/saved-properties.html" class="no-underline">SAVED</a>
+                </li>
+
                 </ul>
+
             </div>
+
         </div>
+
     </section>
 
     <section class="villa-hero-section">
@@ -56,384 +102,379 @@
                         <span id="save-btn-text">SAVE</span>
                         <span class="icon-wrapper" id="save-icon-container" data-icon="save"></span>
                     </button>
-                    <!-- <button class="action-btn" id="save-btn">
-                        SAVE <span class="icon-wrapper" id="save-icon-container" data-icon="save"></span>
-                    </button> -->
+
                     <button class="action-btn" id="share-btn">
                         SHARE <span class="icon-wrapper" data-icon="share"></span>
                     </button>
                 </div>
             </header>
 
-            <div class="villa-hero-gallery">
-                <div class="hero-gallery-left">
-                    <div class="price-badge" id="price-tag">From €350 / daily</div>
-                    <img src="/Images/Index/soho-one.jpg" alt="Villa Main Image" class="gallery-main-img"
-                        id="main-hero-img">
+<!--             <div class="villa-hero-gallery">
+    <div class="hero-gallery-left">
+        <div class="price-badge" id="price-tag">From €350 / daily</div>
+        <img src="/Images/Index/soho-one.jpg" alt="Villa Main Image" class="gallery-main-img"
+            id="main-hero-img">
+    </div>
+    <div class="hero-gallery-right">
+        <div class="gallery-img"><img src="/Images/Index/soho-two.jpg" alt="Villa Interior"></div>
+        <div class="gallery-img"><img src="/Images/Index/soho-three.jpg" alt="Villa Interior"></div>
+        <div class="gallery-img"><img src="/Images/Index/soho-four.jpg" alt="Villa Interior"></div>
+        <div class="gallery-img"><img src="/Images/Index/soho-one.jpg" alt="Villa Interior"></div>
+    </div>
+</div>
+        </div>
+    </section> -->
+
+<!--     <section class="villa-details-section">
+    <div class="villa-details-container">
+
+        <div class="details-left">
+            <div class="details-header">
+                <h2 id="location">Dalmatia</h2>
+                <div class="stats-row" id="stats-row"></div>
+            </div>
+
+            <div class="check-in-out">
+                <div class="check-item">
+                    <h4>Check in</h4>
+                    <p>From 04:00</p>
                 </div>
-                <div class="hero-gallery-right">
-                    <div class="gallery-img"><img src="/Images/Index/soho-two.jpg" alt="Villa Interior"></div>
-                    <div class="gallery-img"><img src="/Images/Index/soho-three.jpg" alt="Villa Interior"></div>
-                    <div class="gallery-img"><img src="/Images/Index/soho-four.jpg" alt="Villa Interior"></div>
-                    <div class="gallery-img"><img src="/Images/Index/soho-one.jpg" alt="Villa Interior"></div>
+                <div class="check-item">
+                    <h4>Check out</h4>
+                    <p>Until 11:00</p>
                 </div>
             </div>
+
+            <div class="details-group">
+                <h3>Amenities</h3>
+                <div class="list-grid" id="amenities-list"></div>
+            </div>
+
+            <div class="details-group">
+                <h3>Distances</h3>
+                <div class="list-grid" id="distances-list"></div>
+            </div>
+
+            <div class="details-group">
+                <h3>Kitchen & dining</h3>
+                <div class="list-grid" id="kitchen-list"></div>
+            </div>
         </div>
-    </section>
 
-    <section class="villa-details-section">
-        <div class="villa-details-container">
+        <div class="details-right">
+            <div class="contact-card">
+                <h2>Contact</h2>
+                <ul class="contact-info">
+                    <li><span class="icon-wrapper" data-icon="phone"></span> +00 000 000 00</li>
+                    <li><span class="icon-wrapper" data-icon="mail"></span> info@gmail.com</li>
+                    <li><span class="icon-wrapper" data-icon="globe"></span> www.villawebsite.com</li>
+                </ul>
+                <p class="pref-method">Preferred contact method: Email<br>Language: English, Croatia</p>
+                <button class="btn-get-offer"
+                    onclick="document.getElementById('about-us-ctasect').scrollIntoView({ behavior: 'smooth' })">GET
+                    AN OFFER</button>
+                <p class="help-link">ASK US FOR HELP</p>
+            </div>
+        </div>
 
-            <div class="details-left">
-                <div class="details-header">
-                    <h2 id="location">Dalmatia</h2>
-                    <div class="stats-row" id="stats-row"></div>
-                </div>
+    </div>
+</section> -->
 
-                <div class="check-in-out">
-                    <div class="check-item">
-                        <h4>Check in</h4>
-                        <p>From 04:00</p>
+<!--     <section class="location">
+    <div class="location-toggler-container">
+        <h2 class="location-title">Location</h2>
+        <div id="map"></div>
+    </div>
+</section> -->
+
+<!--     <div class="gray-background-section">
+    <div class="availability-container">
+        <div class="availability-layout">
+            <div class="calendar-column">
+                <h2>Availability</h2>
+                <div class="calendar-container">
+                    <div class="calendar-nav">
+                        <button id="prev-month" class="nav-btn">&lt;</button>
+                        <span id="current-month-display"></span>
+                        <button id="next-month" class="nav-btn">&gt;</button>
                     </div>
-                    <div class="check-item">
-                        <h4>Check out</h4>
-                        <p>Until 11:00</p>
-                    </div>
-                </div>
 
-                <div class="details-group">
-                    <h3>Amenities</h3>
-                    <div class="list-grid" id="amenities-list"></div>
-                </div>
-
-                <div class="details-group">
-                    <h3>Distances</h3>
-                    <div class="list-grid" id="distances-list"></div>
-                </div>
-
-                <div class="details-group">
-                    <h3>Kitchen & dining</h3>
-                    <div class="list-grid" id="kitchen-list"></div>
-                </div>
-            </div>
-
-            <div class="details-right">
-                <div class="contact-card">
-                    <h2>Contact</h2>
-                    <ul class="contact-info">
-                        <li><span class="icon-wrapper" data-icon="phone"></span> +00 000 000 00</li>
-                        <li><span class="icon-wrapper" data-icon="mail"></span> info@gmail.com</li>
-                        <li><span class="icon-wrapper" data-icon="globe"></span> www.villawebsite.com</li>
-                    </ul>
-                    <p class="pref-method">Preferred contact method: Email<br>Language: English, Croatia</p>
-                    <button class="btn-get-offer"
-                        onclick="document.getElementById('about-us-ctasect').scrollIntoView({ behavior: 'smooth' })">GET
-                        AN OFFER</button>
-                    <p class="help-link">ASK US FOR HELP</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <section class="location">
-        <div class="location-toggler-container">
-            <h2 class="location-title">Location</h2>
-            <div id="map"></div>
-        </div>
-    </section>
-
-    <div class="gray-background-section">
-        <div class="availability-container">
-            <div class="availability-layout">
-                <div class="calendar-column">
-                    <h2>Availability</h2>
-                    <div class="calendar-container">
-                        <div class="calendar-nav">
-                            <button id="prev-month" class="nav-btn">&lt;</button>
-                            <span id="current-month-display"></span>
-                            <button id="next-month" class="nav-btn">&gt;</button>
-                        </div>
-
-                        <div class="calendar-wrapper">
-                            <div class="month-grid">
-                                <div class="month-name" id="month-name-1"></div>
-                                <div class="weekdays">
-                                    <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
-                                </div>
-                                <div class="days" id="days-grid-1"></div>
+                    <div class="calendar-wrapper">
+                        <div class="month-grid">
+                            <div class="month-name" id="month-name-1"></div>
+                            <div class="weekdays">
+                                <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
                             </div>
-                            <div class="month-grid">
-                                <div class="month-name" id="month-name-2"></div>
-                                <div class="weekdays">
-                                    <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
-                                </div>
-                                <div class="days" id="days-grid-2"></div>
+                            <div class="days" id="days-grid-1"></div>
+                        </div>
+                        <div class="month-grid">
+                            <div class="month-name" id="month-name-2"></div>
+                            <div class="weekdays">
+                                <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
                             </div>
+                            <div class="days" id="days-grid-2"></div>
                         </div>
+                    </div>
 
-                        <div class="price-summary-bar">
-                            <div id="daily-price-display">From €350 / daily</div>
-                            <div id="total-price-display">Select dates</div>
-                        </div>
+                    <div class="price-summary-bar">
+                        <div id="daily-price-display">From €350 / daily</div>
+                        <div id="total-price-display">Select dates</div>
                     </div>
                 </div>
+            </div>
 
-                <div class="booking-column">
-                    <div class="booking-box">
-                        <h2 class="book-your-villa-text">Book your villa</h2>
-                        <button class="btn-book">
-                            <span>CALL OWNER</span>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path
-                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                                </path>
-                            </svg>
-                        </button>
-                        <button class="btn-book">
-                            <span>SEND MESSAGE</span>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                                </path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
-                        </button>
-                        <button class="btn-book">
-                            <span>VISIT WEBSITE</span>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                <polyline points="15 3 21 3 21 9"></polyline>
-                                <line x1="10" y1="14" x2="21" y2="3"></line>
-                            </svg>
-                        </button>
-                        <p class="disclaimer">Do not speak the language? No problem.<br><a href="#about-us-ctasect"
-                                class="ask-for-help-text">ASK US FOR HELP</a>
-                        </p>
-                    </div>
+            <div class="booking-column">
+                <div class="booking-box">
+                    <h2 class="book-your-villa-text">Book your villa</h2>
+                    <button class="btn-book">
+                        <span>CALL OWNER</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                            </path>
+                        </svg>
+                    </button>
+                    <button class="btn-book">
+                        <span>SEND MESSAGE</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-book">
+                        <span>VISIT WEBSITE</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                    </button>
+                    <p class="disclaimer">Do not speak the language? No problem.<br><a href="#about-us-ctasect"
+                            class="ask-for-help-text">ASK US FOR HELP</a>
+                    </p>
                 </div>
             </div>
         </div>
     </div>
+</div>
 
-    <section class="home-page-cta-image">
-        <p>
-            Luxury takes many forms nowadays, but one thing <br> doesn't change: luxury is about desire and the ability
-            <br> to
-            create dreams.
-        </p>
-    </section>
+<section class="home-page-cta-image">
+    <p>
+        Luxury takes many forms nowadays, but one thing <br> doesn't change: luxury is about desire and the ability
+        <br> to
+        create dreams.
+    </p>
+</section>
 
-    <section class="about-us-cta" id="about-us-ctasect">
-        <div class="about-us-cta-wrapper">
-            <div class="about-us-cta-left">
-                <div class="about-us-cta-left-wrap">
-                    <div class="about-us-cta-left-top">
-                        <h2>Let’s connect</h2>
-                    </div>
-                    <div class="about-us-cta-left-middle">
-                        <p class="about-us-cta-left-middle-title"><span>Phone</span><span>+385 91 322 8444</span></p>
-                        <p class="about-us-cta-left-middle-title"><span>Email</span><span>prospekt@prospekt.hr</span>
-                        </p>
-                        <p class="about-us-cta-left-middle-title"><span>Address</span><span>Prospekt Ltd <br>Drazice
-                                138, 51 000 Rijeka <br>Croatia</span></p>
-                    </div>
-                    <div class="about-us-cta-left-bottom">
-                        <div class="contact-hero-svg-wrapper">
-                            <div class="svg-holder">
-                                <button type="button" class="icon-white" aria-label="Facebook"><img
-                                        src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg"
-                                        alt="">
-                                </button>
-                            </div>
-
-                            <div class="svg-holder">
-                                <button type="button" class="icon-white" aria-label="Youtube"><img
-                                        src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-youtube.svg"
-                                        alt="">
-                                </button>
-                            </div>
-                            <div class="svg-holder">
-                                <button type="button" class="icon-white" aria-label="Whatsapp"><img
-                                        src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-whatsapp.svg"
-                                        alt="">
-                                </button>
-                            </div>
-                        </div>
-                    </div>
+<section class="about-us-cta" id="about-us-ctasect">
+    <div class="about-us-cta-wrapper">
+        <div class="about-us-cta-left">
+            <div class="about-us-cta-left-wrap">
+                <div class="about-us-cta-left-top">
+                    <h2>Let’s connect</h2>
                 </div>
-            </div>
-            <div class="about-us-cta-right">
-                <div class="contact-form-wrapper">
-                    <div class="contact-form">
-                        <div class="contact-form-top">
-                            <h2>We’d love to hear from you</h2>
+                <div class="about-us-cta-left-middle">
+                    <p class="about-us-cta-left-middle-title"><span>Phone</span><span>+385 91 322 8444</span></p>
+                    <p class="about-us-cta-left-middle-title"><span>Email</span><span>prospekt@prospekt.hr</span>
+                    </p>
+                    <p class="about-us-cta-left-middle-title"><span>Address</span><span>Prospekt Ltd <br>Drazice
+                            138, 51 000 Rijeka <br>Croatia</span></p>
+                </div>
+                <div class="about-us-cta-left-bottom">
+                    <div class="contact-hero-svg-wrapper">
+                        <div class="svg-holder">
+                            <button type="button" class="icon-white" aria-label="Facebook"><img
+                                    src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg"
+                                    alt="">
+                            </button>
                         </div>
-                        <div class="contact-form-middle">
-                            <form class="form">
-                                <div class="form-row">
-                                    <div class="input-wrapper"><input type="text" id="name" name="name" placeholder=" "
-                                            required><label for="name" class="label-text">Your Name</label></div>
-                                    <div class="input-wrapper"><input type="email" id="email" name="email"
-                                            placeholder=" " required><label for="email" class="label-text">Email</label>
-                                    </div>
-                                </div>
-                                <div class="input-wrapper"><textarea id="message" name="message" placeholder=" "
-                                        required></textarea><label for="message" class="label-text">Message</label>
-                                </div>
 
-                                <div class="checkbox-group">
-                                    <input type="checkbox" id="terms" name="terms" required>
-                                    <label for="terms" class="label-text">I accept the <a href="terms.html" target="_blank">Terms and conditions</a>
-                                    </label>
-                                </div>
-                            </form>
+                        <div class="svg-holder">
+                            <button type="button" class="icon-white" aria-label="Youtube"><img
+                                    src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-youtube.svg"
+                                    alt="">
+                            </button>
                         </div>
-                        <div class="contact-form-bottom"><button type="submit" class="sendbtn" id="submitBtn"
-                                disabled>SEND</button></div>
+                        <div class="svg-holder">
+                            <button type="button" class="icon-white" aria-label="Whatsapp"><img
+                                    src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-whatsapp.svg"
+                                    alt="">
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+        <div class="about-us-cta-right">
+            <div class="contact-form-wrapper">
+                <div class="contact-form">
+                    <div class="contact-form-top">
+                        <h2>We’d love to hear from you</h2>
+                    </div>
+                    <div class="contact-form-middle">
+                        <form class="form">
+                            <div class="form-row">
+                                <div class="input-wrapper"><input type="text" id="name" name="name" placeholder=" "
+                                        required><label for="name" class="label-text">Your Name</label></div>
+                                <div class="input-wrapper"><input type="email" id="email" name="email"
+                                        placeholder=" " required><label for="email" class="label-text">Email</label>
+                                </div>
+                            </div>
+                            <div class="input-wrapper"><textarea id="message" name="message" placeholder=" "
+                                    required></textarea><label for="message" class="label-text">Message</label>
+                            </div>
 
-    <div class="share-modal-overlay" id="shareModal">
-        <div class="share-modal">
-            <div class="share-modal-header">
-                <h3>Share this property</h3>
-                <button class="close-share" id="closeShare"><i class="fa-solid fa-xmark"></i></button>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <label for="terms" class="label-text">I accept the <a href="terms.html" target="_blank">Terms and conditions</a>
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="contact-form-bottom"><button type="submit" class="sendbtn" id="submitBtn"
+                            disabled>SEND</button></div>
+                </div>
             </div>
-            <ul class="share-options">
-                <li id="copyLinkBtn">
-                    <i class="fa-regular fa-copy"></i> <span>Copy link</span>
-                </li>
-                <li id="shareFacebookBtn">
-                    <i class="fa-brands fa-facebook-f"></i> <span>Facebook</span>
-                </li>
-                <li id="shareTwitterBtn">
-                    <i class="fa-brands fa-x-twitter"></i> <span>X (formerly Twitter)</span>
-                </li>
-            </ul>
         </div>
     </div>
+</section>
 
-    <footer class="contact-footer-section">
+<div class="share-modal-overlay" id="shareModal">
+    <div class="share-modal">
+        <div class="share-modal-header">
+            <h3>Share this property</h3>
+            <button class="close-share" id="closeShare"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="share-options">
+            <li id="copyLinkBtn">
+                <i class="fa-regular fa-copy"></i> <span>Copy link</span>
+            </li>
+            <li id="shareFacebookBtn">
+                <i class="fa-brands fa-facebook-f"></i> <span>Facebook</span>
+            </li>
+            <li id="shareTwitterBtn">
+                <i class="fa-brands fa-x-twitter"></i> <span>X (formerly Twitter)</span>
+            </li>
+        </ul>
+    </div>
+</div>
 
-        <div class="contact-footer-section-wrapper">
+<footer class="contact-footer-section">
 
-            <!-- <div class="contact-footer-section-wrapper-top">
-            </div> -->
+    <div class="contact-footer-section-wrapper">
 
-            <div class="contact-footer-section-wrapper-bottom">
+        <div class="contact-footer-section-wrapper-bottom">
 
-                <div class="contact-footer-section-wrapper-bottom-left">
+            <div class="contact-footer-section-wrapper-bottom-left">
 
-                    <div class="contact-footer-section-wrapper-bottom-left-top">
-                        <p>
-                            LUXURY RENTALS
-                        </p>
-                    </div>
-
-                    <div class="contact-footer-section-wrapper-bottom-left-middle">
-                        <p>
-                            We ara a lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                            incididunt ut labore et dolore magna aliqua. Ut
-                        </p>
-                    </div>
-
-                    <div class="contact-footer-section-wrapper-bottom-left-last">
-
-                        <div>
-                            <a href="/HTML/terms.html" target="_blank" rel="noopener noreferrer">Terms & Conditions</a>
-                        </div>
-
-                        <div>
-                            Privacy Notice and Cookies
-                        </div>
-
-                        <div>
-                            Imprint
-                        </div>
-
-                    </div>
-
+                <div class="contact-footer-section-wrapper-bottom-left-top">
+                    <p>
+                        LUXURY RENTALS
+                    </p>
                 </div>
 
-                <div class="contact-footer-section-wrapper-bottom-right">
+                <div class="contact-footer-section-wrapper-bottom-left-middle">
+                    <p>
+                        We ara a lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua. Ut
+                    </p>
+                </div>
 
-                    <div class="contact-footer-section-wrapper-bottom-right-one">
+                <div class="contact-footer-section-wrapper-bottom-left-last">
 
-                        <div class="contact-footer-section-wrapper-bottom-right-one-top">
-                            Connect with us
-                        </div>
-
-                        <div class="contact-footer-section-wrapper-bottom-right-one-middle">
-                            +00 000 000 00 <br>
-                            info@luxuryrentals.com
-                        </div>
-
-                        <div class="contact-footer-section-wrapper-bottom-right-one-end">
-                            <div class="contact-hero-wrapper-bottom-right-box-nest-bottom">
-
-                                <div class="contact-hero-svg-wrapper">
-
-                                    <div class="svg-holder">
-                                        <button type="button" aria-label="Facebook"><img
-                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg"
-                                                alt="">
-                                        </button>
-                                        </a>
-                                    </div>
-
-                                    <div class="svg-holder">
-                                        <button type="button" aria-label="Youtube"><img
-                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-youtube.svg"
-                                                alt="">
-                                        </button>
-                                    </div>
-
-                                    <div class="svg-holder">
-                                        <button type="button" aria-label="Dribbble"><img
-                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-dribbble.svg"
-                                                alt="">
-                                        </button>
-                                    </div>
-
-                                    <div class="svg-holder">
-                                        <button type="button" aria-label="Figma"><img
-                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-figma.svg"
-                                                alt="">
-                                        </button>
-                                    </div>
-
-                                    <div class="svg-holder">
-                                        <button type="button" aria-label="Whatsapp"><img
-                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-whatsapp.svg"
-                                                alt="">
-                                        </button>
-                                    </div>
-
-                                </div>
-
-                            </div>
-                        </div>
-
+                    <div>
+                        <a href="/HTML/terms.html" target="_blank" rel="noopener noreferrer">Terms & Conditions</a>
                     </div>
 
-                    <div class="contact-footer-section-wrapper-bottom-right-two">
-                        Luxury rentals. | © All rights reserved 2022-2023
+                    <div>
+                        Privacy Notice and Cookies
                     </div>
 
+                    <div>
+                        Imprint
+                    </div>
 
                 </div>
 
             </div>
 
+            <div class="contact-footer-section-wrapper-bottom-right">
+
+                <div class="contact-footer-section-wrapper-bottom-right-one">
+
+                    <div class="contact-footer-section-wrapper-bottom-right-one-top">
+                        Connect with us
+                    </div>
+
+                    <div class="contact-footer-section-wrapper-bottom-right-one-middle">
+                        +00 000 000 00 <br>
+                        info@luxuryrentals.com
+                    </div>
+
+                    <div class="contact-footer-section-wrapper-bottom-right-one-end">
+                        <div class="contact-hero-wrapper-bottom-right-box-nest-bottom">
+
+                            <div class="contact-hero-svg-wrapper">
+
+                                <div class="svg-holder">
+                                    <button type="button" aria-label="Facebook"><img
+                                            src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg"
+                                            alt="">
+                                    </button>
+                                    </a>
+                                </div>
+
+                                <div class="svg-holder">
+                                    <button type="button" aria-label="Youtube"><img
+                                            src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-youtube.svg"
+                                            alt="">
+                                    </button>
+                                </div>
+
+                                <div class="svg-holder">
+                                    <button type="button" aria-label="Dribbble"><img
+                                            src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-dribbble.svg"
+                                            alt="">
+                                    </button>
+                                </div>
+
+                                <div class="svg-holder">
+                                    <button type="button" aria-label="Figma"><img
+                                            src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-figma.svg"
+                                            alt="">
+                                    </button>
+                                </div>
+
+                                <div class="svg-holder">
+                                    <button type="button" aria-label="Whatsapp"><img
+                                            src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-whatsapp.svg"
+                                            alt="">
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="contact-footer-section-wrapper-bottom-right-two">
+                    Luxury rentals. | © All rights reserved 2022-2023
+                </div>
+
+
+            </div>
+
         </div>
 
-    </footer>
+    </div>
+
+</footer> -->
 
 
     <script src="/JS/villas.js"></script>
