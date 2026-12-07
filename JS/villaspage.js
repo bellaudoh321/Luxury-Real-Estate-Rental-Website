@@ -166,21 +166,48 @@ document.addEventListener('DOMContentLoaded', () => {
         renderResults(filterVillas());
     }
 
-    const nameInput = document.getElementById('name');
-    const emailInput = document.getElementById('email');
-    const messageInput = document.getElementById('message');
-    const termsCheckbox = document.getElementById('terms');
-    const submitBtn = document.getElementById('submitBtn');
-
-    if (submitBtn) {
-        function checkFormStatus() {
-            const ok = nameInput.value.trim() && emailInput.value.trim() &&
-                messageInput.value.trim() && termsCheckbox.checked;
-            submitBtn.disabled = !ok;
-        }
-        nameInput.addEventListener('input', checkFormStatus);
-        emailInput.addEventListener('input', checkFormStatus);
-        messageInput.addEventListener('input', checkFormStatus);
-        termsCheckbox.addEventListener('change', checkFormStatus);
+(() => {
+    
+    const nameInput = document.getElementById("name");
+    const emailInput = document.getElementById("email");
+    const messageInput = document.getElementById("message");
+    const termsCheckbox = document.getElementById("terms");
+    const submitBtn = document.getElementById("submitBtn");
+    
+    if (!nameInput || !emailInput || !messageInput || !termsCheckbox || !submitBtn) {
+        console.warn("Form elements not found on this page.");
+        return;
     }
-});
+    
+    const checkFormStatus = () => {
+        const hasName = nameInput.value.trim() !== "";
+        const hasEmail = emailInput.value.trim() !== "";
+        const hasMessage = messageInput.value.trim() !== "";
+        const termsAccepted = termsCheckbox.checked;
+        
+        submitBtn.disabled = !(hasName && hasEmail && hasMessage && termsAccepted);
+    };
+    
+    nameInput.addEventListener("input", checkFormStatus);
+    emailInput.addEventListener("input", checkFormStatus);
+    messageInput.addEventListener("input", checkFormStatus);
+    termsCheckbox.addEventListener("change", checkFormStatus);
+})();
+//     const nameInput = document.getElementById('name');
+//     const emailInput = document.getElementById('email');
+//     const messageInput = document.getElementById('message');
+//     const termsCheckbox = document.getElementById('terms');
+//     const submitBtn = document.getElementById('submitBtn');
+
+//     if (submitBtn) {
+//         function checkFormStatus() {
+//             const ok = nameInput.value.trim() && emailInput.value.trim() &&
+//                 messageInput.value.trim() && termsCheckbox.checked;
+//             submitBtn.disabled = !ok;
+//         }
+//         nameInput.addEventListener('input', checkFormStatus);
+//         emailInput.addEventListener('input', checkFormStatus);
+//         messageInput.addEventListener('input', checkFormStatus);
+//         termsCheckbox.addEventListener('change', checkFormStatus);
+//     }
+// });

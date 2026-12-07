@@ -354,7 +354,7 @@ li {
 .contact-hero-svg-wrapper {
     display: flex;
     gap: 1rem;
-    justify-content: center;
+    justify-content: flex-start; 
     width: 100%;
 }
 
