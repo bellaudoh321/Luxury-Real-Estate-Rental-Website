@@ -1,3 +1,37 @@
+(() => {
+  try {
+    const toggle = document.querySelector(".about-nav-toggle");
+    const panel = document.querySelector(".about-navigations-wrapper");
+    if (!toggle || !panel) return;
+
+    const setOpen = (open) => {
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      panel.classList.toggle("is-open", open);
+    };
+
+    toggle.addEventListener("click", () => {
+      setOpen(toggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    panel.addEventListener("click", (e) => {
+      if (e.target.closest("a")) setOpen(false);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+
+    const mq = window.matchMedia("(min-width: 769px)");
+    const onChange = (e) => { if (e.matches) setOpen(false); };
+    mq.addEventListener("change", onChange);
+  } catch (err) {
+    console.error("[nav] init failed:", err);
+  }
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
 
     const VILLA_LIST = Object.entries(villasData).map(([id, v]) => ({
@@ -193,6 +227,7 @@ document.addEventListener('DOMContentLoaded', () => {
     messageInput.addEventListener("input", checkFormStatus);
     termsCheckbox.addEventListener("change", checkFormStatus);
 })();
+});
 //     const nameInput = document.getElementById('name');
 //     const emailInput = document.getElementById('email');
 //     const messageInput = document.getElementById('message');
