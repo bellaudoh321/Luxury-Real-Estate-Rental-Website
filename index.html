@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon"
+        href="https://cdn.vectorstock.com/i/1000v/34/96/real-estate-logo-house-roof-related-to-property-vector-26173496.jpg"
+        type="image/x-icon">
+    <link rel="stylesheet" href="/CSS/style.css">
+    <title>Home Page</title>
+</head>
+
+<body>
+
+    <section class="nav-bar-plus-hero">
+
+        <div class="home-nav-bar">
+
+            <div class="about-nav-bar">
+
+                <div class="about-nav-bar-wrapper">
+
+                    <div class="about-luxury-text-wrapper">
+
+                        <p class="about-luxury-text">
+                            <a href="/HTML/index.html" class="no-underline">LUXURY RENTALS</a>
+                        </p>
+
+                    </div>
+
+                    <div class="about-navigations-wrapper">
+
+                        <ul class="about-navigations">
+                            <li class="about-villas-text"><a href="/HTML/villaspage.html"
+                                    class="no-underline">VILLAS</a></li>
+                            <li class="about-villas-text"><a href="/HTML/about.html" class="no-underline">ABOUT US</a>
+                            </li>
+                            <li class="about-villas-text"><a href="/HTML/contact.html" class="no-underline">CONTACT</a>
+                            </li>
+                            <li class="about-villas-text"><a href="/HTML/saved-properties.html"
+                                    class="no-underline">SAVED</a></li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="home-hero-section">
+
+            <div class="home-hero-section-wrapper">
+
+                <div class="home-hero-section-wrapper-top">
+
+                    <div class="home-hero-section-wrapper-top-text">
+                        BE OUR GUEST
+                    </div>
+
+                    <div class="home-hero-subtitle-box">
+                        LIVE LIKE A KING IN OUR BEST HOUSES
+                    </div>
+
+                </div>
+
+                <div class="home-hero-section-wrapper-bottom">
+
+                    <div class="hero__search-container">
+                        <div class="hero__search-bar">
+
+                            <div class="hero__search-fields">
+
+                                <div class="hero__field hero__field--location">
+
+                                    <div class="hero__field-content">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <span class="hero__field-label">Location</span>
+                                    </div>
+
+                                    <svg class="hero__dropdown-icon" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="rgba(24, 29, 36, 1)" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+
+                                    <ul class="hero__dropdown-menu">
+
+                                        <li class="hero__dropdown-item" data-value="Greece">Greece</li>
+
+                                        <li class="hero__dropdown-item" data-value="Italy">Italy</li>
+
+                                        <li class="hero__dropdown-item" data-value="France">France</li>
+
+                                        <li class="hero__dropdown-item" data-value="Spain">Spain</li>
+
+                                    </ul>
+
+                                </div>
+
+                                <div class="hero__field hero__field--dates">
+
+                                    <div class="hero__field-content">
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                        <span class="hero__field-label">Dates</span>
+                                    </div>
+
+                                    <svg class="hero__dropdown-icon" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="rgba(24, 29, 36, 1)" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+
+                                    <div class="hero__calendar">
+
+                                        <div class="hero__calendar-header">
+
+                                            <button type="button" class="hero__calendar-nav"
+                                                id="prevMonth">&lt;</button>
+
+                                            <span class="hero__calendar-title" id="calendarTitle">Month Year</span>
+
+                                            <button type="button" class="hero__calendar-nav"
+                                                id="nextMonth">&gt;</button>
+
+                                        </div>
+
+                                        <div class="hero__calendar-weekdays">
+                                            <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                                        </div>
+
+                                        <div class="hero__calendar-days" id="calendarDays"></div>
+
+                                    </div>
+                                </div>
+
+                                <div class="hero__field hero__field--guests">
+                                    <div class="hero__field-content">
+                                        <i class="fa-solid fa-user"></i>
+                                        <span class="hero__field-label">Guests</span>
+                                    </div>
+                                    <svg class="hero__dropdown-icon" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="rgba(24, 29, 36, 1)" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                    <div class="hero__counter">
+                                        <div class="hero__counter-row">
+                                            <div class="hero__counter-info">
+                                                <span class="hero__counter-title">Adults</span>
+                                                <span class="hero__counter-subtitle">Ages 13 or above</span>
+                                            </div>
+                                            <div class="hero__counter-controls">
+                                                <button type="button" class="hero__counter-btn" id="btn-adults-minus"
+                                                    disabled>-</button>
+                                                <span class="hero__counter-value" id="count-adults">0</span>
+                                                <button type="button" class="hero__counter-btn"
+                                                    id="btn-adults-plus">+</button>
+                                            </div>
+                                        </div>
+                                        <div class="hero__counter-divider"></div>
+                                        <div class="hero__counter-row">
+                                            <div class="hero__counter-info">
+                                                <span class="hero__counter-title">Children</span>
+                                                <span class="hero__counter-subtitle">Ages 2–12</span>
+                                            </div>
+                                            <div class="hero__counter-controls">
+                                                <button type="button" class="hero__counter-btn" id="btn-children-minus"
+                                                    disabled>-</button>
+                                                <span class="hero__counter-value" id="count-children">0</span>
+                                                <button type="button" class="hero__counter-btn"
+                                                    id="btn-children-plus">+</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="hero__field hero__field--price">
+                                    <div class="hero__field-content">
+                                        <i class="fa-solid fa-tag"></i>
+                                        <span class="hero__field-label">Price</span>
+                                    </div>
+                                    <svg class="hero__dropdown-icon" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="rgba(24, 29, 36, 1)" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                    <div class="hero__price-dropdown">
+                                        <p class="hero__price-helper">Drag the slider to choose the price range</p>
+                                        <div class="hero__slider-values">
+                                            <span id="price-min-text">€110</span>
+                                            <span id="price-max-text">€350</span>
+                                        </div>
+                                        <div class="hero__slider-container">
+                                            <div class="hero__slider-track" id="slider-track"></div>
+                                            <input type="range" id="price-min" min="110" max="350" value="110"
+                                                step="10">
+                                            <input type="range" id="price-max" min="110" max="350" value="350"
+                                                step="10">
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <button class="hero__search-button">
+                                <span class="hero__search-text">Search</span>
+                                <svg class="hero__search-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                            </button>
+
+                        </div>
+
+                        <button class="hero__add-filters">ADD FILTERS<i class="fa-solid fa-filter"></i></button>
+
+                        <div class="hero__filters-popup">
+
+                            <div class="hero__filters-popup-top">
+                                <h2 class="hero__filters-popup-title">Filters</h2>
+                                <button class="hero__filters-popup-close" id="closeFilters">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+                            </div>
+
+                            <div class="hero__filters-popup-middle">
+
+                                <div class="hero__filters-column">
+                                    <h3 class="hero__filters-heading">Location</h3>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Seaside">
+                                        Seaside</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Countryside">
+                                        Countryside</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Village">
+                                        Village</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Town"> Town</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Mountains">
+                                        Mountains</label>
+                                </div>
+
+                                <div class="hero__filters-column">
+                                    <h3 class="hero__filters-heading">Wellness</h3>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Swimming pool">
+                                        Swimming
+                                        pool</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Indoor pool">
+                                        Indoor
+                                        pool</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Jacuzzi">
+                                        Jacuzzi</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Fitness/Gym">
+                                        Fitness/Gym</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Sauna">
+                                        Sauna</label>
+                                </div>
+
+                                <div class="hero__filters-column">
+                                    <h3 class="hero__filters-heading">Outdoor</h3>
+                                    <label class="hero__filters-label"><input type="checkbox"
+                                            value="Outdoor dining table"> Outdoor
+                                        dining table</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Outdoor grill">
+                                        Outdoor
+                                        grill</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Boat mooring"> Boat
+                                        mooring</label>
+                                    <label class="hero__filters-label"><input type="checkbox"
+                                            value="Electric car charger"> Electric
+                                        car charger</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Private parking">
+                                        Private
+                                        parking</label>
+                                </div>
+
+                                <div class="hero__filters-column">
+                                    <h3 class="hero__filters-heading">Activity</h3>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Playground">
+                                        Playground</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Playstation">
+                                        Playstation</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Satellite/Cable">
+                                        Satellite/Cable</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Table tennis">
+                                        Table
+                                        tennis</label>
+                                </div>
+
+                                <div class="hero__filters-column">
+                                    <h3 class="hero__filters-heading">Amenities</h3>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Fireplace">
+                                        Fireplace</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Air conditioning">
+                                        Air
+                                        conditioning</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Feeding chair">
+                                        Feeding
+                                        chair</label>
+                                    <label class="hero__filters-label"><input type="checkbox" value="Iron & Board"> Iron
+                                        &
+                                        Board</label>
+                                </div>
+
+                            </div>
+
+                            <div class="hero__filters-popup-bottom">
+                                <button class="hero__filters-clear" id="clearFilters">Clear All</button>
+                                <button class="hero__filters-show" id="showVillas">Show 24 villas</button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- <div class="search-bar-container">
+
+                        <div class="search-fields-wrapper">
+
+                            <div class="search-field">
+                                <span class="search-label bold">Italy</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+
+                            <div class="search-field">
+                                <span class="search-label">Select Dates</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+
+                            <div class="search-field">
+                                <span class="search-label"><strong>2</strong> Guests</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+
+                            <div class="search-field">
+                                <span class="search-label">Price</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <button class="search-button">
+                            Search
+                            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </button>
+
+                    </div> -->
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="top-pick-villas">
+        <div class="top-pick-villas__header">
+            <h2 class="top-pick-villas__title">Top Pick Villas</h2>
+            <p class="top-pick-villas__subtitle">
+                Curabitur efficitur ante vel mi bibendum, et maximus nisl ultricies. Morbi nec tempus dui, sit amet
+                facilisis nisl. <br> Ut vel urna quis urna tristique tempus. Etiam lobortis est at mauris eleifend, id
+                tempor purus ultricies.
+            </p>
+        </div>
+
+        <div class="top-pick-villas__slider-wrapper">
+            <button class="top-pick-villas__nav-btn top-pick-villas__nav-btn--left" aria-label="Previous villas"
+                disabled>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 18l-6-6 6-6" />
+                </svg>
+            </button>
+
+            <div class="top-pick-villas__track-wrapper" id="villasTrack">
+                <div class="top-pick-villas__track">
+
+                    <article class="villa-card">
+                        <div class="villa-card__image-wrapper">
+                            <img src="/Images/Index/makarska-one.png" alt="Villa Makarska" class="villa-card__image">
+                            <div class="villa-card__overlay"></div>
+                            <div class="villa-card__badge"><span>From <strong>€280</strong> / daily</span></div>
+                            <button class="villa-card__heart" data-villa-id="makarska" data-villa-name="Villa Makarska"
+                                data-villa-location="Italy" data-villa-category="Mountains" data-villa-price="280"
+                                data-villa-image="/Images/Index/makarska-one.png" data-villa-guests="8"
+                                data-villa-bedrooms="8" data-villa-bathrooms="4" data-villa-sqm="460"
+                                aria-label="Add Villa Makarska to favorites">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                            <div class="villa-card__pagination">
+                                <button class="villa-card__dot villa-card__dot--active"
+                                    data-image="/Images/Index/makarska-one.png" aria-label="Image 1"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/makarska-two.jpg"
+                                    aria-label="Image 2"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/makarska-three.jpg"
+                                    aria-label="Image 3"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/makarska-four.jpg"
+                                    aria-label="Image 4"></button>
+                            </div>
+                        </div>
+                        <div class="villa-card__content">
+                            <div class="villa-card__location">
+                                <span class="villa-card__country">Italy</span>
+                                <span class="villa-card__separator">•</span>
+                                <span class="villa-card__category">Mountains</span>
+                            </div>
+
+                            <!-- <h3 class="villa-card__name">Villa Makarska<i class="fa-solid fa-arrow-up-right-from-square" style="color: black;"></i></h3> -->
+
+                            <div class="villa-card__title-row">
+                                <h3 class="villa-card__name">Villa Makarska</h3>
+                                <a href="/HTML/villas.html?villa=makarska" class="villa-card__link"
+                                    aria-label="View Villa Makarska details">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+
+                            <div class="villa-card__amenities">
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg><span>8 guests</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M2 4v16"></path>
+                                        <path d="M2 8h18a2 2 0 0 1 2 2v10"></path>
+                                        <path d="M2 17h20"></path>
+                                        <path d="M6 8v9"></path>
+                                    </svg><span>8 bedrooms</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <path d="M9 15l6-6"></path>
+                                    </svg><span>460 m²</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3">
+                                        </path>
+                                        <line x1="10" y1="5" x2="8" y2="7"></line>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <line x1="7" y1="19" x2="7" y2="21"></line>
+                                        <line x1="17" y1="19" x2="17" y2="21"></line>
+                                    </svg><span>4 bathrooms</span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="villa-card">
+                        <div class="villa-card__image-wrapper">
+                            <img src="/Images/Index/roxane-one.png" alt="Villa Roxane" class="villa-card__image">
+                            <div class="villa-card__overlay"></div>
+                            <div class="villa-card__badge"><span>From <strong>€110</strong> / daily</span></div>
+                            <button class="villa-card__heart" data-villa-id="roxane" data-villa-name="Villa Roxane"
+                                data-villa-location="Greece" data-villa-category="Seaside" data-villa-price="110"
+                                data-villa-image="/Images/Index/roxane-one.png" data-villa-guests="11"
+                                data-villa-bedrooms="6" data-villa-bathrooms="25" data-villa-sqm="120"
+                                aria-label="Add Villa Roxane to favorites">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                            <div class="villa-card__pagination">
+                                <button class="villa-card__dot villa-card__dot--active"
+                                    data-image="/Images/Index/roxane-one.png" aria-label="Image 1"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/roxane-two.jpg"
+                                    aria-label="Image 2"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/roxane-three.jpg"
+                                    aria-label="Image 3"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/roxane-four.jpg"
+                                    aria-label="Image 4"></button>
+                            </div>
+                        </div>
+                        <div class="villa-card__content">
+                            <div class="villa-card__location">
+                                <span class="villa-card__country">Greece</span>
+                                <span class="villa-card__separator">•</span>
+                                <span class="villa-card__category">Seaside</span>
+                            </div>
+
+                            <div class="villa-card__title-row">
+                                <h3 class="villa-card__name">Villa Roxane</h3>
+                                <a href="/HTML/villas.html?villa=roxane" class="villa-card__link"
+                                    aria-label="View Villa Roxane details">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+
+                            <!-- <h3 class="villa-card__name">Villa Roxane</h3> -->
+
+                            <div class="villa-card__amenities">
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg><span>11 guests</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M2 4v16"></path>
+                                        <path d="M2 8h18a2 2 0 0 1 2 2v10"></path>
+                                        <path d="M2 17h20"></path>
+                                        <path d="M6 8v9"></path>
+                                    </svg><span>6 bedrooms</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <path d="M9 15l6-6"></path>
+                                    </svg><span>120 m²</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3">
+                                        </path>
+                                        <line x1="10" y1="5" x2="8" y2="7"></line>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <line x1="7" y1="19" x2="7" y2="21"></line>
+                                        <line x1="17" y1="19" x2="17" y2="21"></line>
+                                    </svg><span>25 bathrooms</span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="villa-card">
+                        <div class="villa-card__image-wrapper">
+                            <img src="/Images/Index/aphrodite-one.png" alt="Villa Aphrodite" class="villa-card__image">
+                            <div class="villa-card__overlay"></div>
+                            <div class="villa-card__badge"><span>From <strong>€240</strong> / daily</span></div>
+                            <button class="villa-card__heart" data-villa-id="aphrodite"
+                                data-villa-name="Villa Aphrodite" data-villa-location="Greece"
+                                data-villa-category="Seaside" data-villa-price="240"
+                                data-villa-image="/Images/Index/aphrodite-one.png" data-villa-guests="12"
+                                data-villa-bedrooms="6" data-villa-bathrooms="5" data-villa-sqm="460"
+                                aria-label="Add Villa Aphrodite to favorites">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                            <div class="villa-card__pagination">
+                                <button class="villa-card__dot villa-card__dot--active"
+                                    data-image="/Images/Index/aphrodite-one.png" aria-label="Image 1"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/aphrodite-two.jpg"
+                                    aria-label="Image 2"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/aphrodite-three.jpg"
+                                    aria-label="Image 3"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/aphrodite-four.jpg"
+                                    aria-label="Image 4"></button>
+                            </div>
+                        </div>
+                        <div class="villa-card__content">
+                            <div class="villa-card__location">
+                                <span class="villa-card__country">Greece</span>
+                                <span class="villa-card__separator">•</span>
+                                <span class="villa-card__category">Seaside</span>
+                            </div>
+
+                            <div class="villa-card__title-row">
+                                <h3 class="villa-card__name">Villa Aphrodite</h3>
+                                <a href="/HTML/villas.html?villa=aphrodite" class="villa-card__link"
+                                    aria-label="View Villa Aphrodite details">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                            <!-- <h3 class="villa-card__name">Villa Aphrodite</h3> -->
+                            <div class="villa-card__amenities">
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg><span>12 guests</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M2 4v16"></path>
+                                        <path d="M2 8h18a2 2 0 0 1 2 2v10"></path>
+                                        <path d="M2 17h20"></path>
+                                        <path d="M6 8v9"></path>
+                                    </svg><span>6 bedrooms</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <path d="M9 15l6-6"></path>
+                                    </svg><span>460 m²</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3">
+                                        </path>
+                                        <line x1="10" y1="5" x2="8" y2="7"></line>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <line x1="7" y1="19" x2="7" y2="21"></line>
+                                        <line x1="17" y1="19" x2="17" y2="21"></line>
+                                    </svg><span>5 bathrooms</span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="villa-card">
+                        <div class="villa-card__image-wrapper">
+                            <img src="/Images/Index/soho-one.jpg" alt="Villa Soho" class="villa-card__image">
+                            <div class="villa-card__overlay"></div>
+                            <div class="villa-card__badge"><span>From <strong>€350</strong> / daily</span></div>
+                            <button class="villa-card__heart" data-villa-id="soho" data-villa-name="Villa Soho"
+                                data-villa-location="Italy" data-villa-category="Town" data-villa-price="350"
+                                data-villa-image="/Images/Index/soho-one.jpg" data-villa-guests="8"
+                                data-villa-bedrooms="6" data-villa-bathrooms="6" data-villa-sqm="270"
+                                aria-label="Add Villa Soho to favorites">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                            <div class="villa-card__pagination">
+                                <button class="villa-card__dot villa-card__dot--active"
+                                    data-image="/Images/Index/soho-one.jpg" aria-label="Image 1"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/soho-two.jpg"
+                                    aria-label="Image 2"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/soho-three.jpg"
+                                    aria-label="Image 3"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/soho-four.jpg"
+                                    aria-label="Image 4"></button>
+                            </div>
+                        </div>
+                        <div class="villa-card__content">
+                            <div class="villa-card__location">
+                                <span class="villa-card__country">Italy</span>
+                                <span class="villa-card__separator">•</span>
+                                <span class="villa-card__category">Town</span>
+                            </div>
+
+                            <div class="villa-card__title-row">
+                                <h3 class="villa-card__name">Villa Soho</h3>
+                                <a href="/HTML/villas.html?villa=soho" class="villa-card__link"
+                                    aria-label="View Villa Soho details">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                            <!-- <h3 class="villa-card__name">Villa Soho</h3> -->
+                            <div class="villa-card__amenities">
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg><span>8 guests</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M2 4v16"></path>
+                                        <path d="M2 8h18a2 2 0 0 1 2 2v10"></path>
+                                        <path d="M2 17h20"></path>
+                                        <path d="M6 8v9"></path>
+                                    </svg><span>6 bedrooms</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <path d="M9 15l6-6"></path>
+                                    </svg><span>270 m²</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3">
+                                        </path>
+                                        <line x1="10" y1="5" x2="8" y2="7"></line>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <line x1="7" y1="19" x2="7" y2="21"></line>
+                                        <line x1="17" y1="19" x2="17" y2="21"></line>
+                                    </svg><span>6 bathrooms</span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="villa-card">
+                        <div class="villa-card__image-wrapper">
+                            <img src="/Images/Index/thebes-one.jpg" alt="Villa Thebes" class="villa-card__image">
+                            <div class="villa-card__overlay"></div>
+                            <div class="villa-card__badge"><span>From <strong>€200</strong> / daily</span></div>
+                            <button class="villa-card__heart" data-villa-id="thebes" data-villa-name="Villa Thebes"
+                                data-villa-location="Greece" data-villa-category="Countryside" data-villa-price="200"
+                                data-villa-image="/Images/Index/thebes-one.jpg" data-villa-guests="8"
+                                data-villa-bedrooms="4" data-villa-bathrooms="3" data-villa-sqm="220"
+                                aria-label="Add Villa Thebes to favorites">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                            <div class="villa-card__pagination">
+                                <button class="villa-card__dot villa-card__dot--active"
+                                    data-image="/Images/Index/thebes-one.jpg" aria-label="Image 1"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/thebes-two.jpg"
+                                    aria-label="Image 2"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/thebes-three.jpg"
+                                    aria-label="Image 3"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/thebes-four.jpg"
+                                    aria-label="Image 4"></button>
+                            </div>
+                        </div>
+                        <div class="villa-card__content">
+                            <div class="villa-card__location">
+                                <span class="villa-card__country">Greece</span>
+                                <span class="villa-card__separator">•</span>
+                                <span class="villa-card__category">Countryside</span>
+                            </div>
+
+                            <div class="villa-card__title-row">
+                                <h3 class="villa-card__name">Villa Thebes</h3>
+                                <a href="/HTML/villas.html?villa=thebes" class="villa-card__link"
+                                    aria-label="View Villa Thebes details">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                            <!-- <h3 class="villa-card__name">Villa Thebes</h3> -->
+                            <div class="villa-card__amenities">
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg><span>8 guests</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M2 4v16"></path>
+                                        <path d="M2 8h18a2 2 0 0 1 2 2v10"></path>
+                                        <path d="M2 17h20"></path>
+                                        <path d="M6 8v9"></path>
+                                    </svg><span>4 bedrooms</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <path d="M9 15l6-6"></path>
+                                    </svg><span>220 m²</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3">
+                                        </path>
+                                        <line x1="10" y1="5" x2="8" y2="7"></line>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <line x1="7" y1="19" x2="7" y2="21"></line>
+                                        <line x1="17" y1="19" x2="17" y2="21"></line>
+                                    </svg><span>3 bathrooms</span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="villa-card">
+                        <div class="villa-card__image-wrapper">
+                            <img src="/Images/Index/aura-one.jpg" alt="Villa Aura" class="villa-card__image">
+                            <div class="villa-card__overlay"></div>
+                            <div class="villa-card__badge"><span>From <strong>€180</strong> / daily</span></div>
+                            <button class="villa-card__heart" data-villa-id="aura" data-villa-name="Villa Aura"
+                                data-villa-location="Italy" data-villa-category="Village" data-villa-price="180"
+                                data-villa-image="/Images/Index/aura-one.jpg" data-villa-guests="4"
+                                data-villa-bedrooms="2" data-villa-bathrooms="2" data-villa-sqm="110"
+                                aria-label="Add Villa Aura to favorites">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                            <div class="villa-card__pagination">
+                                <button class="villa-card__dot villa-card__dot--active"
+                                    data-image="/Images/Index/aura-one.jpg" aria-label="Image 1"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/aura-two.jpg"
+                                    aria-label="Image 2"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/aura-three.jpg"
+                                    aria-label="Image 3"></button>
+                                <button class="villa-card__dot" data-image="/Images/Index/aura-four.jpg"
+                                    aria-label="Image 4"></button>
+                            </div>
+                        </div>
+                        <div class="villa-card__content">
+                            <div class="villa-card__location">
+                                <span class="villa-card__country">Italy</span>
+                                <span class="villa-card__separator">•</span>
+                                <span class="villa-card__category">Village</span>
+                            </div>
+                            <div class="villa-card__title-row">
+                                <h3 class="villa-card__name">Villa Aura</h3>
+                                <a href="/HTML/villas.html?villa=aura" class="villa-card__link"
+                                    aria-label="View Villa Aura details">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                            <!-- <h3 class="villa-card__name">Villa Aura</h3> -->
+                            <div class="villa-card__amenities">
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg><span>4 guests</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M2 4v16"></path>
+                                        <path d="M2 8h18a2 2 0 0 1 2 2v10"></path>
+                                        <path d="M2 17h20"></path>
+                                        <path d="M6 8v9"></path>
+                                    </svg><span>2 bedrooms</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <path d="M9 15l6-6"></path>
+                                    </svg><span>110 m²</span></div>
+                                <div class="villa-card__amenity"><svg width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3">
+                                        </path>
+                                        <line x1="10" y1="5" x2="8" y2="7"></line>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <line x1="7" y1="19" x2="7" y2="21"></line>
+                                        <line x1="17" y1="19" x2="17" y2="21"></line>
+                                    </svg><span>2 bathrooms</span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <button class="top-pick-villas__nav-btn top-pick-villas__nav-btn--right" aria-label="Next villas">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 18l6-6-6-6" />
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <section class="our-regions">
+
+        <div class="our-regions-wrapper">
+
+            <div class="our-regions-holder">
+
+                <div class="our-regions-top">
+
+                    <div class="our-regions-top-nest">
+
+                        <h1 class="our-regions-text-up">
+                            OUR REGIONS
+                        </h1>
+
+                        <p class="our-regions-text-down">
+                            Fusce blandit magna eget felis dapibus, ac lacinia quam faucibus. Quisque feugiat felis a
+                            quam
+                            volutpat, non scelerisque nibh scelerisque.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="our-regions-bottom">
+
+                    <div class="our-regions-bottom-left">
+
+                        <img src="/Images/Index/ourregion1.png" alt="">
+
+                        <div class="image-overlay-text">
+                            <h2>Mountains</h2>
+                            <p>87 properties</p>
+                        </div>
+
+                    </div>
+
+                    <div class="our-regions-bottom-right">
+
+                        <img src="/Images/Index/ourregion2.png" alt="">
+
+                        <div class="image-overlay-text">
+                            <h2>Coastline</h2>
+                            <p>64 properties</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="our-properties-specialties">
+
+        <div class="our-properties-specialties-wrapper">
+
+            <div class="our-properties-specialties-wrapper-top">
+                <h2>Our properties specialities</h2>
+            </div>
+
+            <div class="our-properties-specialties-wrapper-bottom">
+
+                <div class="our-properties-specialties-wrapper-bottom-one">
+                    <div class="our-properties-specialties-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9BDAB" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 12h20M2 16h20M2 20h20M4 8c2-2 4-2 6 0s4 2 6 0 4-2 6 0" />
+                        </svg>
+                    </div>
+                    <div class="our-properties-specialties-title">Seafront</div>
+                    <div class="our-properties-specialties-link">have a look <span>&#8594;</span></div>
+                </div>
+
+                <!-- Line 1 -->
+                <div class="our-properties-specialties-wrapper-bottom-line-container">
+                    <div class="our-properties-specialties-wrapper-bottom-line"></div>
+                </div>
+
+                <div class="our-properties-specialties-wrapper-bottom-two">
+                    <div class="our-properties-specialties-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9BDAB" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7 1.39-.58 4.72.23 6.5 2.23A9.04 9.04 0 0 1 12 5Z" />
+                            <path d="M8 14v.5" />
+                            <path d="M16 14v.5" />
+                            <path d="M11.25 16.25h1.5L12 17l-.75-.75Z" />
+                        </svg>
+                    </div>
+                    <div class="our-properties-specialties-title">Pet friendly</div>
+                    <div class="our-properties-specialties-link">pets allowed <span>&#8594;</span></div>
+                </div>
+
+                <div class="our-properties-specialties-wrapper-bottom-line-container">
+                    <div class="our-properties-specialties-wrapper-bottom-line"></div>
+                </div>
+
+                <div class="our-properties-specialties-wrapper-bottom-three">
+                    <div class="our-properties-specialties-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9BDAB" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 16h10a3 3 0 0 0 3-3V9a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3Z" />
+                            <path d="M9 16v3" />
+                            <path d="M15 16v3" />
+                            <path d="M16 9l-3 3-2-2-2 2" />
+                        </svg>
+                    </div>
+                    <div class="our-properties-specialties-title">Electric car</div>
+                    <div class="our-properties-specialties-link">charge your car <span>&#8594;</span></div>
+                </div>
+
+                <div class="our-properties-specialties-wrapper-bottom-line-container">
+                    <div class="our-properties-specialties-wrapper-bottom-line"></div>
+                </div>
+
+                <div class="our-properties-specialties-wrapper-bottom-four">
+                    <div class="our-properties-specialties-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9BDAB" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m6.5 6.5 11 11" />
+                            <path d="m21 21-1-1" />
+                            <path d="m3 3 1 1" />
+                            <path d="m18 22 4-4" />
+                            <path d="m2 6 4-4" />
+                            <path d="m3 10 7-7" />
+                            <path d="m14 21 7-7" />
+                        </svg>
+                    </div>
+                    <div class="our-properties-specialties-title">Fitness/Gym</div>
+                    <div class="our-properties-specialties-link">work out <span>&#8594;</span></div>
+                </div>
+
+                <!-- Line 4 -->
+                <div class="our-properties-specialties-wrapper-bottom-line-container">
+                    <div class="our-properties-specialties-wrapper-bottom-line"></div>
+                </div>
+
+                <div class="our-properties-specialties-wrapper-bottom-five">
+                    <div class="our-properties-specialties-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9BDAB" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22V8" />
+                            <path d="M5 12H2a10 10 0 0 0 20 0h-3" />
+                            <path d="M8 5h8" />
+                            <path d="M10 2h4" />
+                        </svg>
+                    </div>
+                    <div class="our-properties-specialties-title">Boat mooring</div>
+                    <div class="our-properties-specialties-link">take a trip <span>&#8594;</span></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="home-page-cta">
+
+        <div class="become-a-host">
+
+            <div class="become-a-host-wrapper">
+
+                <div class="become-a-host-top">
+
+                    <p class="become-a-host-top-up">Become a host</p>
+
+                    <h2 class="become-a-host-top-down">
+                        Become a host
+                    </h2>
+
+                </div>
+
+                <div class="become-a-host-middle">
+                    <p>
+                        Join the elite league of hosts specializing in luxury villas and unlock a world of exclusive
+                        opportunities.
+                    </p>
+                </div>
+
+                <div class="become-a-host-bottom">
+
+                    <button type="submit" class="joinbtn" id="joinBtn"
+                        onclick="document.getElementById('about-us-ctasect').scrollIntoView({ behavior: 'smooth' })">JOIN
+                        TODAY
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about-us-main-content-area">
+
+        <div class="about-us-main-content-area-wrapper">
+
+            <div class="about-us-main-content-area-left">
+
+                <div class="about-us-main-content-area-left-top">
+                    <h1>
+                        About us
+                    </h1>
+                </div>
+
+                <div class="about-us-main-content-area-left-middle">
+                    <p>
+                        Curabitur efficitur ante vel mi bibendum, et maximus nisl ultricies. Morbi nec tempus dui, sit
+                        amet facilisis nisl. <br> <br>
+                        Ut vel urna quis urna tristique tempus. Etiam lobortis est at mauris eleifend, id tempor purus
+                        ultricies. <br> <br>
+                        Curabitur efficitur luctus enim nec sollicitudin. Fusce venenatis venenatis lorem eu accumsan.
+                        Nunc sit amet mi vitae odio porttitor feugiat. Sed quis sem elementum, viverra ligula at,
+                        lobortis magna. Praesent congue nibh in dolor rutrum, et euismod quam elementum. <br> <br>
+                        <strong>Mauris justo felis, iaculis quis sagittis</strong> sit amet, feugiat vitae est. Aliquam
+                        porta ex elit,
+                        sit amet rutrum turpis egestas viverra. Quisque at libero purus.
+                    </p>
+                </div>
+
+                <div class="about-us-main-content-area-left-bottom">
+                    <p>
+                        We strive to offer you best possible homes to stay.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="about-us-main-content-area-right">
+
+                <img src="/Images/Index/aboutusimageleft.png" class="imageleft" alt="Friends">
+                <img src="/Images/Index/aboutusimageright.png" class="imageright" alt="Pool view">
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="home-page-cta-image">
+        <p>
+            Luxury takes many forms nowadays, but one thing <br> doesn't change: luxury is about desire and the ability
+            <br> to
+            create dreams.
+        </p>
+    </section>
+
+    <section class="about-us-cta" id="about-us-ctasect">
+
+        <div class="about-us-cta-wrapper">
+
+            <div class="about-us-cta-left">
+
+                <div class="about-us-cta-left-wrap">
+
+                    <div class="about-us-cta-left-top">
+
+                        <h2>
+                            Let’s connect
+                        </h2>
+
+                    </div>
+
+                    <div class="about-us-cta-left-middle">
+
+                        <p class="about-us-cta-left-middle-title">
+                            <span>Phone</span>
+                            <span>+385 91 322 8444</span>
+                        </p>
+
+                        <p class="about-us-cta-left-middle-title">
+                            <span>Email</span>
+                            <span>prospekt@prospekt.hr</span>
+                        </p>
+
+                        <p class="about-us-cta-left-middle-title">
+                            <span>Address</span>
+                            <span>
+                                Prospekt Ltd <br>
+                                Drazice 138, 51 000 Rijeka <br>
+                                Croatia
+                            </span>
+                        </p>
+                    </div>
+
+                    <div class="about-us-cta-left-bottom">
+
+                        <div class="contact-hero-svg-wrapper">
+
+                            <div class="svg-holder">
+                                <button type="button" class="icon-white" aria-label="Facebook"><img
+                                        src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg"
+                                        alt="">
+                                </button>
+                            </div>
+
+                            <div class="svg-holder">
+                                <button type="button" class="icon-white" aria-label="Youtube"><img
+                                        src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-youtube.svg"
+                                        alt="">
+                                </button>
+                            </div>
+
+                            <div class="svg-holder">
+                                <button type="button" class="icon-white" aria-label="Whatsapp"><img
+                                        src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-whatsapp.svg"
+                                        alt="">
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-us-cta-right">
+
+                <div class="contact-form-wrapper">
+
+                    <div class="contact-form">
+
+                        <div class="contact-form-top">
+
+                            <h2>We’d love to hear from you</h2>
+
+                        </div>
+
+                        <div class="contact-form-middle">
+
+                            <form id="letsconnectform" action="https://formspree.io/f/xbgowerl" method="POST" autocomplete="on">
+
+                                <div class="form-row">
+
+                                    <div class="input-wrapper">
+
+                                        <input type="text" id="name" name="name" placeholder=" " required>
+                                        <label for="name" class="label-text">Your Name</label>
+
+                                    </div>
+
+                                    <div class="input-wrapper">
+
+                                        <input type="email" id="email" name="email" placeholder=" " required>
+                                        <label for="email" class="label-text">Email</label>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="input-wrapper">
+                                    <textarea id="message" name="message" placeholder=" " required></textarea>
+                                    <label for="message" class="label-text">Message</label>
+                                </div>
+
+                                <div class="checkbox-group">
+
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <label for="terms" class="label-text">
+                                        I accept the <a href="terms.html" target="_blank">Terms and conditions</a>
+                                    </label>
+
+                                </div>
+
+                                <input type="hidden" name="_next" value="http://127.0.0.1:5500/thank-you.html">
+
+                            </form>
+
+                        </div>
+
+                        <div class="contact-form-bottom">
+
+                            <button type="submit" form="letsconnectform" class="sendbtn" id="submitBtn" disabled>SEND</button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="contact-footer-section">
+
+        <div class="contact-footer-section-wrapper">
+
+
+            <div class="contact-footer-section-wrapper-bottom">
+
+                <div class="contact-footer-section-wrapper-bottom-left">
+
+                    <div class="contact-footer-section-wrapper-bottom-left-top">
+                        <p>
+                            LUXURY RENTALS
+                        </p>
+                    </div>
+
+                    <div class="contact-footer-section-wrapper-bottom-left-middle">
+                        <p>
+                            We ara a lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                            incididunt ut labore et dolore magna aliqua. Ut
+                        </p>
+                    </div>
+
+                    <div class="contact-footer-section-wrapper-bottom-left-last">
+
+                        <div>
+                            <a href="/HTML/terms.html" target="_blank" rel="noopener noreferrer">Terms & Conditions</a>
+                        </div>
+
+                        <div>
+                            Privacy Notice and Cookies
+                        </div>
+
+                        <div>
+                            Imprint
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-footer-section-wrapper-bottom-right">
+
+                    <div class="contact-footer-section-wrapper-bottom-right-one">
+
+                        <div class="contact-footer-section-wrapper-bottom-right-one-top">
+                            Connect with us
+                        </div>
+
+                        <div class="contact-footer-section-wrapper-bottom-right-one-middle">
+                            +00 000 000 00 <br>
+                            info@luxuryrentals.com
+                        </div>
+
+                        <div class="contact-footer-section-wrapper-bottom-right-one-end">
+                            <div class="contact-hero-wrapper-bottom-right-box-nest-bottom">
+
+                                <div class="contact-hero-svg-wrapper">
+
+                                    <div class="svg-holder">
+                                        <button type="button" aria-label="Facebook"><img
+                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg"
+                                                alt="">
+                                        </button>
+                                        </a>
+                                    </div>
+
+                                    <div class="svg-holder">
+                                        <button type="button" aria-label="Youtube"><img
+                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-youtube.svg"
+                                                alt="">
+                                        </button>
+                                    </div>
+
+                                    <div class="svg-holder">
+                                        <button type="button" aria-label="Dribbble"><img
+                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-dribbble.svg"
+                                                alt="">
+                                        </button>
+                                    </div>
+
+                                    <div class="svg-holder">
+                                        <button type="button" aria-label="Figma"><img
+                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-figma.svg"
+                                                alt="">
+                                        </button>
+                                    </div>
+
+                                    <div class="svg-holder">
+                                        <button type="button" aria-label="Whatsapp"><img
+                                                src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-whatsapp.svg"
+                                                alt="">
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-footer-section-wrapper-bottom-right-two">
+                        Luxury rentals. | © All rights reserved 2022-2023
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="/JS/script.js"></script>
+    <script src="/JS/search-bar.js"></script>
+</body>
+
+</html>
