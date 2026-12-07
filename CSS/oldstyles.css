@@ -210,49 +210,53 @@ li {
 
 .villa-hero-section {
     width: 100%;
-    padding: 40px 0 60px;
+    padding: clamp(1.5rem, 4vw, 2.5rem) 0 clamp(2rem, 6vw, 3.75rem);
     display: flex;
     justify-content: center;
 }
 
 .villa-hero-container {
     width: 85%;
-    max-width: 1440px;
+    max-width: 90rem;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 1rem;
 }
 
 .villa-hero-header {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    height: 64px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    height: auto;
 }
 
 .villa-hero-header h1 {
     font-family: 'Rufina', serif;
     font-weight: 700;
-    font-size: 52px;
-    line-height: 64px;
-    letter-spacing: 1px;
+    font-size: clamp(2rem, 1.1rem + 4.5vw, 3.25rem);
+    line-height: 1.23;
+    letter-spacing: 0.0625rem;
     margin: 0;
+    overflow-wrap: break-word;
 }
 
 .villa-hero-actions {
     display: flex;
-    gap: 31px;
+    flex-wrap: wrap;
+    gap: 1rem 1.9375rem;
     align-items: center;
 }
 
 .action-btn {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 0.5rem;
+    min-height: 2.75rem;
     font-family: 'Raleway', sans-serif;
     font-weight: 600;
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     text-transform: uppercase;
     color: #181D24;
     transition: opacity 0.2s;
@@ -263,8 +267,8 @@ li {
 }
 
 .action-btn .icon-wrapper svg {
-    width: 24px;
-    height: 24px;
+    width: 1.5rem;
+    height: 1.5rem;
     display: block;
     stroke: #181D24;
     transition: all 0.3s ease;
@@ -277,15 +281,16 @@ li {
 
 .villa-hero-gallery {
     display: flex;
-    gap: 12px;
-    height: 574.6px;
+    flex-direction: column;
+    gap: 0.75rem;
+    height: auto;
 }
 
 .hero-gallery-left {
-    flex: 1.35;
-    height: 100%;
+    width: 100%;
+    height: 18.75rem;
     position: relative;
-    border-radius: 12px;
+    border-radius: 0.75rem;
     overflow: hidden;
 }
 
@@ -298,30 +303,31 @@ li {
 
 .price-badge {
     position: absolute;
-    top: 24px;
-    left: 24px;
+    top: 1.5rem;
+    left: 1.5rem;
     background: rgba(245, 233, 214, 1);
-    padding: 12px;
-    border-radius: 4px;
+    padding: 0.75rem;
+    border-radius: 0.25rem;
     font-family: 'Raleway', sans-serif;
     font-weight: 700;
-    font-size: 16px;
-    line-height: 24px;
-    letter-spacing: 0%;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    letter-spacing: 0;
     color: #181D24;
     z-index: 10;
 }
 
 .hero-gallery-right {
-    flex: 1;
+    width: 100%;
+    height: 18.75rem;
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
-    gap: 12px;
+    gap: 0.75rem;
 }
 
 .gallery-img {
-    border-radius: 12px;
+    border-radius: 0.75rem;
     overflow: hidden;
 }
 
@@ -353,7 +359,6 @@ li {
     gap: 40px;
 }
 
-/* Left Side */
 .details-left {
     flex: 1;
     max-width: 748px;
@@ -556,7 +561,6 @@ li {
     font-size: 17.33px;
     line-height: 26px;
     letter-spacing: 0%;
-
 }
 
 .share-modal-overlay {
@@ -725,7 +729,6 @@ li {
     letter-spacing: 0%;
     text-align: center;
     vertical-align: middle;
-
 }
 
 .weekdays {
@@ -1180,7 +1183,6 @@ li {
     transform: translate(-50%, 0);
 }
 
-
 .contact-footer-section {
     background-color: #DFE3E7;
     max-width: 100%;
@@ -1394,21 +1396,6 @@ a {
 }
 
 @media (max-width: 1100px) {
-    .villa-hero-gallery {
-        flex-direction: column;
-        height: auto;
-    }
-
-    .hero-gallery-left {
-        width: 100%;
-        height: 400px;
-    }
-
-    .hero-gallery-right {
-        width: 100%;
-        height: 400px;
-    }
-
     .villa-details-container {
         flex-direction: column;
     }
@@ -1425,22 +1412,6 @@ a {
 }
 
 @media (max-width: 768px) {
-    .villa-hero-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 16px;
-        height: auto;
-    }
-
-    .hero-gallery-right {
-        grid-template-columns: 1fr 1fr;
-        height: 300px;
-    }
-
-    .hero-gallery-left {
-        height: 300px;
-    }
-
     .list-grid {
         grid-template-columns: 1fr;
     }
@@ -1463,5 +1434,42 @@ a {
     .about-us-cta-right {
         width: 100%;
         height: auto;
+    }
+}
+
+/* ===== VILLA HERO — tablet / desktop layers ===== */
+
+/* 768px+: header row + 400px stacked gallery (matches old 769–1100 look) */
+@media (min-width: 48rem) {
+    .villa-hero-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        height: 4rem;
+    }
+
+    .hero-gallery-left,
+    .hero-gallery-right {
+        height: 25rem;
+    }
+}
+
+/* 1100px+: side-by-side gallery, original 574.6px height */
+@media (min-width: 68.75rem) {
+    .villa-hero-gallery {
+        flex-direction: row;
+        height: 35.9125rem;
+    }
+
+    .hero-gallery-left {
+        flex: 1.35;
+        width: auto;
+        height: 100%;
+    }
+
+    .hero-gallery-right {
+        flex: 1;
+        width: auto;
+        height: 100%;
     }
 }

@@ -1,6 +1,3 @@
-/* ============================================================
-   Nav bar (hamburger) — isolated, self-contained, non-fatal
-   ============================================================ */
 (() => {
   try {
     const toggle = document.querySelector(".about-nav-toggle");
@@ -35,9 +32,6 @@
   }
 })();
 
-/* ============================================================
-   Villa page — guarded, wrapped so nothing is fatal
-   ============================================================ */
 document.addEventListener("DOMContentLoaded", () => {
   try {
     const urlParams = new URLSearchParams(window.location.search);
@@ -70,7 +64,6 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     if (villa) {
-      /* ---- Header fields (all guarded) ---- */
       const nameEl = document.getElementById('villa-name');
       if (nameEl) nameEl.textContent = villa.name;
 
@@ -82,7 +75,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
       document.title = villa.name + " - Luxury Rental";
 
-      /* ---- Images ---- */
       const mainImg = document.getElementById('main-hero-img');
       if (mainImg) mainImg.src = `/Images/Thirteen Villas/${villaId}-one.jpg`;
 
@@ -94,7 +86,7 @@ document.addEventListener("DOMContentLoaded", () => {
         galleryImgs[3].src = `/Images/Thirteen Villas/${villaId}-five.jpg`;
       }
 
-      /* ---- Icon injection (safe, batched) ---- */
+
       const iconMap = {
         save:  document.querySelector('[data-icon="save"]'),
         share: document.querySelector('[data-icon="share"]'),
@@ -108,7 +100,6 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       });
 
-      /* ---- Stats row ---- */
       const statsRow = document.getElementById('stats-row');
       if (statsRow) {
         statsRow.innerHTML = '';
@@ -127,7 +118,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
       }
 
-      /* ---- Lists ---- */
       const populateList = (elementId, dataArray, formatText) => {
         const list = document.getElementById(elementId);
         if (!list) return;
@@ -144,7 +134,6 @@ document.addEventListener("DOMContentLoaded", () => {
       populateList('distances-list', villa.distances, (d) => `${d.name} (${d.val})`);
       populateList('kitchen-list',   villa.kitchen);
 
-      /* ---- Save button ---- */
       const saveBtn = document.getElementById('save-btn');
       const saveBtnText = document.getElementById('save-btn-text');
       const STORAGE_KEY = 'savedVillas';
@@ -184,7 +173,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
       }
 
-      /* ---- Share modal ---- */
       const shareBtn = document.getElementById('share-btn');
       const shareModal = document.getElementById('shareModal');
       const closeShareBtn = document.getElementById('closeShare');
@@ -219,7 +207,6 @@ document.addEventListener("DOMContentLoaded", () => {
         window.open(`https://x.com/intent/tweet?url=${encodeURIComponent(window.location.href)}&text=Check out ${villa.name}!`, '_blank');
       });
 
-      /* ---- Map ---- */
       const mapContainer = document.getElementById('map');
       if (mapContainer && typeof L !== 'undefined') {
         const locationCoords = {
@@ -234,7 +221,6 @@ document.addEventListener("DOMContentLoaded", () => {
         setTimeout(() => map.invalidateSize(), 100);
       }
 
-      /* ---- Calendar ---- */
       try {
         let rawPrice = villa.price || "€350";
         let numericPrice = parseInt(rawPrice.replace('€', '').trim());
@@ -335,7 +321,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    /* ---- Terms checkbox ---- */
     const termsCheckbox = document.getElementById('terms');
     const submitBtn = document.getElementById('submitBtn');
     if (termsCheckbox && submitBtn) {

@@ -208,8 +208,6 @@ li {
     color: white;
 }
 
-/* ===== VILLA HERO — mobile-first (320px base) ===== */
-
 .villa-hero-section {
     width: 100%;
     padding: clamp(1.5rem, 4vw, 2.5rem) 0 clamp(2rem, 6vw, 3.75rem);
@@ -345,188 +343,199 @@ li {
     transform: scale(1.05);
 }
 
-/* ===== /VILLA HERO ===== */
+/* ===== VILLA DETAILS — mobile-first ===== */
 
 .villa-details-section {
     width: 100%;
-    padding: 40px 0 100px;
+    padding: clamp(1.5rem, 3vw, 2.5rem) 0 clamp(3rem, 7vw, 6.25rem);
     display: flex;
     justify-content: center;
 }
 
 .villa-details-container {
     width: 85%;
-    max-width: 1440px;
+    max-width: 90rem;
     display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 40px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: clamp(1.5rem, 4vw, 2.5rem);
 }
 
 /* Left Side */
 .details-left {
-    flex: 1;
-    max-width: 748px;
+    max-width: 46.75rem;
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: clamp(1.5rem, 3vw, 2rem);
 }
 
 .details-header h2 {
     font-family: 'Rufina', serif;
     font-weight: 700;
-    font-size: 36px;
-    line-height: 44px;
-    letter-spacing: 1px;
-    margin: 0 0 8px 0;
+    font-size: clamp(1.75rem, 1.25rem + 2vw, 2.25rem);
+    line-height: 1.22;
+    letter-spacing: 0.0625rem;
+    margin: 0 0 0.5rem 0;
+    overflow-wrap: break-word;
 }
 
 .stats-row {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 0.5rem;
     font-family: 'Raleway', sans-serif;
     font-weight: 500;
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     color: #181D24;
 }
 
 .stats-row .stat-item {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 0.5rem;
 }
 
 .stats-row .stat-item:not(:last-child)::after {
     content: '/';
     color: #181D24;
-    margin-left: 8px;
+    margin-left: 0.5rem;
     opacity: 0.5;
 }
 
 .stats-row .stat-item svg {
-    width: 18px;
-    height: 18px;
+    width: 1.125rem;
+    height: 1.125rem;
 }
 
 .check-in-out {
     display: flex;
-    gap: 40px;
+    flex-wrap: wrap;
+    gap: 1.5rem 2.5rem;
 }
 
 .check-item h4 {
     font-family: 'Rufina', serif;
     font-weight: 700;
-    font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 1px;
-    margin: 0 0 8px 0;
+    font-size: clamp(1.25rem, 1rem + 1vw, 1.5rem);
+    line-height: 1.33;
+    letter-spacing: 0.0625rem;
+    margin: 0 0 0.5rem 0;
 }
 
 .check-item p {
     font-family: 'Raleway', sans-serif;
     font-weight: 500;
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     margin: 0;
 }
 
 .details-group h3 {
     font-family: 'Rufina', serif;
     font-weight: 700;
-    font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 1px;
-    margin: 0 0 16px 0;
+    font-size: clamp(1.25rem, 1rem + 1vw, 1.5rem);
+    line-height: 1.33;
+    letter-spacing: 0.0625rem;
+    margin: 0 0 1rem 0;
 }
 
 .list-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px 16px;
+    grid-template-columns: 1fr;
+    gap: 0.75rem 1rem;
 }
 
 .icon-list-item {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 0.75rem;
     font-family: 'Raleway', sans-serif;
     font-weight: 400;
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 1.5rem;
     color: #181D24;
+    overflow-wrap: break-word;
 }
 
 .icon-list-item svg {
-    width: 20px;
-    height: 20px;
+    width: 1.25rem;
+    height: 1.25rem;
     flex-shrink: 0;
     stroke: #181D24;
 }
 
 .details-right {
-    width: 490px;
-    flex-shrink: 0;
+    width: 100%;
 }
 
 .contact-card {
     background: rgba(24, 29, 36, 1);
-    border-radius: 10px 10px 60px 10px;
-    padding: 60px 80px;
+    border-radius: 0.625rem 0.625rem 2.5rem 0.625rem;
+    padding: clamp(1.5rem, 6vw, 2.5rem) clamp(1.25rem, 5vw, 2.5rem);
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 1.5rem;
     box-sizing: border-box;
 }
 
 .contact-card h2 {
     font-family: 'Rufina', serif;
     font-weight: 700;
-    font-size: 44px;
-    line-height: 56px;
-    letter-spacing: 1px;
+    font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem);
+    line-height: 1.27;
+    letter-spacing: 0.0625rem;
     color: rgba(245, 233, 214, 1);
     margin: 0;
+    overflow-wrap: break-word;
 }
 
 .contact-info {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 0.75rem;
 }
 
 .contact-info li {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 0.75rem;
     font-family: 'Raleway', sans-serif;
-    font-size: 16px;
+    font-size: 1rem;
     color: #FFFFFF;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.contact-info .icon-wrapper {
+    display: inline-flex;
+    flex-shrink: 0;
 }
 
 .contact-info svg {
-    width: 20px;
-    height: 20px;
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
     stroke: #FFFFFF;
 }
 
 .pref-method {
     font-family: 'Raleway', sans-serif;
-    font-size: 14px;
-    line-height: 22px;
+    font-size: 0.875rem;
+    line-height: 1.375rem;
     color: rgba(255, 255, 255, 0.7);
     margin: 0;
+    overflow-wrap: break-word;
 }
 
 .btn-get-offer {
     width: 100%;
-    height: 48px;
+    height: 3rem;
     background: rgba(245, 233, 214, 1);
-    border-radius: 10px 10px 10px 0;
+    border-radius: 0.625rem 0.625rem 0.625rem 0;
     font-family: 'Raleway', sans-serif;
     font-weight: 600;
-    font-size: 16px;
+    font-size: 1rem;
     text-transform: uppercase;
     color: #181D24;
     display: flex;
@@ -542,30 +551,52 @@ li {
 .help-link {
     font-family: 'Raleway', sans-serif;
     font-weight: 600;
-    font-size: 16px;
+    font-size: 1rem;
     text-transform: uppercase;
     color: rgba(137, 152, 166, 1);
     text-align: center;
     margin: 0;
-    /* cursor: pointer; */
 }
 
 #daily-price-display {
     font-family: 'Raleway', sans-serif;
     font-weight: 700;
-    font-style: Bold;
-    font-size: 17.33px;
-    line-height: 26px;
-    letter-spacing: 0%;
+    font-size: 1.0831rem;
+    line-height: 1.625rem;
 }
 
 #total-price-display {
     font-family: 'Raleway', sans-serif;
     font-weight: 700;
-    font-style: Bold;
-    font-size: 17.33px;
-    line-height: 26px;
-    letter-spacing: 0%;
+    font-size: 1.0831rem;
+    line-height: 1.625rem;
+}
+
+/* ===== LOCATION — mobile-first ===== */
+
+.location-toggler-container {
+    max-width: 68.125rem;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    border-radius: 0.625rem 0.625rem 9.375rem 0.625rem;
+}
+
+.location-title {
+    font-weight: 700;
+    font-size: clamp(1.5rem, 1rem + 2vw, 2rem);
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-family: "Rufina", serif;
+}
+
+#map {
+    height: clamp(20rem, 25vw + 12rem, 31.25rem);
+    width: 100%;
+    border-radius: 0.625rem;
+    border-bottom-right-radius: min(9.375rem, 20vw);
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
+    background-color: #e0e0e0;
+    filter: grayscale(0.6) sepia(0.1) contrast(0.9);
 }
 
 .share-modal-overlay {
@@ -652,35 +683,6 @@ li {
     color: #555;
 }
 
-.location-toggler-container {
-    max-width: 1090px;
-    margin: 2rem auto;
-    padding: 0 1rem;
-    border-radius: 10px 10px 150px 10px;
-    /* border: 2px solid red; */
-}
-
-.location-title {
-    font-weight: 700;
-    font-size: 32px;
-    color: #333;
-    margin-bottom: 0.5rem;
-    font-family: "Rufina", serif;
-}
-
-#map {
-    height: 500px;
-    width: 100%;
-    border-radius: 10px 150px 10px 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    background-color: #e0e0e0;
-    filter: grayscale(0.6) sepia(0.1) contrast(0.9);
-    border-bottom-right-radius: 150px;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-    border-bottom-left-radius: 10px;
-}
-
 .availability-layout {
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -728,10 +730,8 @@ li {
     margin-bottom: 10px;
     font-family: 'Raleway', sans-serif;
     font-weight: 700;
-    font-style: Bold;
     font-size: 16px;
     line-height: 24px;
-    letter-spacing: 0%;
     text-align: center;
     vertical-align: middle;
 }
@@ -816,7 +816,6 @@ li {
     color: #1a202c;
     font-family: "Rufina", serif;
     font-weight: 700;
-    font-style: Bold;
     font-size: 32px;
     line-height: 44px;
     letter-spacing: 1px;
@@ -841,11 +840,8 @@ li {
     transition: background 0.3s;
     font-family: 'Raleway', sans-serif;
     font-weight: 600;
-    font-style: SemiBold;
     font-size: 16px;
     line-height: 24px;
-    letter-spacing: 0%;
-    vertical-align: middle;
     text-transform: uppercase;
 }
 
@@ -865,11 +861,8 @@ li {
     line-height: 1.6;
     font-family: 'Raleway', sans-serif;
     font-weight: 500;
-    font-style: Medium;
     font-size: 13px;
     line-height: 24px;
-    letter-spacing: 0%;
-    vertical-align: middle;
 }
 
 .disclaimer a {
@@ -884,11 +877,8 @@ li {
 .ask-for-help-text {
     font-family: 'Raleway', sans-serif;
     font-weight: 600;
-    font-style: SemiBold;
     font-size: 16px;
     line-height: 24px;
-    letter-spacing: 0%;
-    vertical-align: middle;
     text-transform: uppercase;
 }
 
@@ -901,7 +891,6 @@ li {
     background-repeat: no-repeat;
     display: flex;
     padding-top: 33vh;
-    /* align-items: center; */
     justify-content: center;
     text-align: center;
     font-family: "Playfair", serif;
@@ -909,9 +898,6 @@ li {
     font-style: Italic;
     font-size: 32px;
     line-height: 56px;
-    letter-spacing: 0px;
-    text-align: center;
-    vertical-align: middle;
 }
 
 .gray-background-section {
@@ -924,7 +910,6 @@ li {
     width: 83%;
     max-width: 1100px;
     margin: 0 auto;
-    /* border: 2px solid green; */
 }
 
 .about-us-cta {
@@ -1036,7 +1021,6 @@ li {
     align-items: center;
     justify-content: center;
     border-radius: 8px 8px 80px 8px;
-    /* border: 2px solid black; */
 }
 
 .contact-form {
@@ -1192,7 +1176,6 @@ li {
     background-color: #DFE3E7;
     max-width: 100%;
     height: 50vh;
-    /* border: 2px solid green; */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1202,20 +1185,17 @@ li {
 .contact-footer-section-wrapper {
     width: 83%;
     height: 90%;
-    /* border: 2px dashed navy; */
     display: flex;
     flex-direction: column;
 }
 
 .contact-footer-section-wrapper-top {
     width: 100%;
-    /* border: 2px solid black; */
     height: 50%;
 }
 
 .contact-footer-section-wrapper-bottom {
     width: 100%;
-    /* border: 2px solid magenta; */
     flex: 1;
     display: flex;
     justify-content: space-between;
@@ -1224,7 +1204,6 @@ li {
 .contact-footer-section-wrapper-bottom-left {
     width: 60%;
     height: 100%;
-    /* border: 2px solid gold; */
     display: flex;
     flex-direction: column;
 }
@@ -1232,14 +1211,12 @@ li {
 .contact-footer-section-wrapper-bottom-right {
     width: 32%;
     height: 100%;
-    /* border: 2px solid greenyellow; */
 }
 
 .contact-footer-section-wrapper-bottom-left-top,
 .contact-footer-section-wrapper-bottom-left-middle,
 .contact-footer-section-wrapper-bottom-left-last {
     width: 100%;
-    /* border: 2px solid indianred; */
 }
 
 .contact-footer-section-wrapper-bottom-left-top {
@@ -1248,7 +1225,6 @@ li {
     font-weight: 500;
     line-height: 24px;
     letter-spacing: 2px;
-    font-style: medium;
     font-size: 20px;
 }
 
@@ -1259,7 +1235,6 @@ li {
     font-family: "Raleway", sans-serif;
     font-size: 18px;
     line-height: 28px;
-    letter-spacing: 0%;
 }
 
 .contact-footer-section-wrapper-bottom-left-last {
@@ -1281,7 +1256,6 @@ li {
 }
 
 .contact-footer-section-wrapper-bottom-left-last>div:not(:first-child) {
-    /* border: 2px solid red; */
     align-items: center;
     justify-content: center;
 }
@@ -1295,25 +1269,20 @@ li {
 .contact-footer-section-wrapper-bottom-right-one>div {
     width: 100%;
     flex: 1;
-    /* border: 2px solid blue; */
 }
 
 .contact-footer-section-wrapper-bottom-right-one {
     height: 60%;
-    /* border: 2px solid mediumaquamarine; */
     display: flex;
     flex-direction: column;
 }
 
 .contact-footer-section-wrapper-bottom-right-two {
     height: 20%;
-    /* border: 2px solid mediumvioletred; */
     font-family: "Raleway", sans-serif;
     font-weight: 400;
-    font-style: regular;
     font-size: 14px;
     line-height: 24px;
-    letter-spacing: 0%;
     display: flex;
     align-items: center;
 }
@@ -1321,19 +1290,15 @@ li {
 .contact-footer-section-wrapper-bottom-right-one-top {
     font-weight: 700;
     font-family: "Raleway", sans-serif;
-    font-style: bold;
     font-size: 18px;
     line-height: 24px;
-    letter-spacing: 0%;
 }
 
 .contact-footer-section-wrapper-bottom-right-one-middle {
     font-family: "Raleway", sans-serif;
     font-weight: 500;
-    font-style: medium;
     font-size: 16px;
     line-height: 24px;
-    letter-spacing: 0%;
 }
 
 .contact-footer-section-wrapper-bottom-right-one-end {
@@ -1358,7 +1323,6 @@ a {
 /* NAV BAR */
 
 @media (min-width: 769px) {
-
     .about-nav-bar {
         height: 5rem;
     }
@@ -1400,32 +1364,7 @@ a {
     }
 }
 
-@media (max-width: 1100px) {
-    .villa-details-container {
-        flex-direction: column;
-    }
-
-    .details-left,
-    .details-right,
-    .contact-card {
-        width: 100%;
-    }
-
-    .list-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
 @media (max-width: 768px) {
-    .list-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-card {
-        padding: 40px;
-        border-radius: 10px 10px 40px 10px;
-    }
-
     .availability-layout {
         grid-template-columns: 1fr;
     }
@@ -1444,7 +1383,6 @@ a {
 
 /* ===== VILLA HERO — tablet / desktop layers ===== */
 
-/* 768px+: header row + 400px stacked gallery (matches old 769–1100 look) */
 @media (min-width: 48rem) {
     .villa-hero-header {
         flex-direction: row;
@@ -1459,7 +1397,6 @@ a {
     }
 }
 
-/* 1100px+: side-by-side gallery, original 574.6px height */
 @media (min-width: 68.75rem) {
     .villa-hero-gallery {
         flex-direction: row;
@@ -1476,5 +1413,41 @@ a {
         flex: 1;
         width: auto;
         height: 100%;
+    }
+}
+
+/* ===== VILLA DETAILS — tablet / desktop layers ===== */
+
+@media (min-width: 48rem) {
+    .list-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-card {
+        padding: 3.75rem 5rem;
+        border-radius: 0.625rem 0.625rem 3.75rem 0.625rem;
+        gap: 2.5rem;
+    }
+}
+
+@media (min-width: 68.75rem) {
+    .villa-details-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 2.5rem;
+    }
+
+    .details-left {
+        flex: 1;
+    }
+
+    .details-right {
+        width: 30.625rem;
+        flex-shrink: 0;
+    }
+
+    .list-grid {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
