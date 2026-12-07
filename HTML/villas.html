@@ -105,6 +105,26 @@
 </div>
         </div>
     </section>
+    
+    <div class="share-modal-overlay" id="shareModal">
+    <div class="share-modal">
+        <div class="share-modal-header">
+            <h3>Share this property</h3>
+            <button class="close-share" id="closeShare"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="share-options">
+            <li id="copyLinkBtn">
+                <i class="fa-regular fa-copy"></i> <span>Copy link</span>
+            </li>
+            <li id="shareFacebookBtn">
+                <i class="fa-brands fa-facebook-f"></i> <span>Facebook</span>
+            </li>
+            <li id="shareTwitterBtn">
+                <i class="fa-brands fa-x-twitter"></i> <span>X (formerly Twitter)</span>
+            </li>
+        </ul>
+    </div>
+</div>
 
 <section class="villa-details-section">
     <div class="villa-details-container">
@@ -251,98 +271,147 @@
     </p>
 </section>
 
-<!-- <section class="about-us-cta" id="about-us-ctasect">
-    <div class="about-us-cta-wrapper">
-        <div class="about-us-cta-left">
-            <div class="about-us-cta-left-wrap">
-                <div class="about-us-cta-left-top">
-                    <h2>Let’s connect</h2>
-                </div>
-                <div class="about-us-cta-left-middle">
-                    <p class="about-us-cta-left-middle-title"><span>Phone</span><span>+385 91 322 8444</span></p>
-                    <p class="about-us-cta-left-middle-title"><span>Email</span><span>prospekt@prospekt.hr</span>
-                    </p>
-                    <p class="about-us-cta-left-middle-title"><span>Address</span><span>Prospekt Ltd <br>Drazice
-                            138, 51 000 Rijeka <br>Croatia</span></p>
-                </div>
-                <div class="about-us-cta-left-bottom">
-                    <div class="contact-hero-svg-wrapper">
-                        <div class="svg-holder">
-                            <button type="button" class="icon-white" aria-label="Facebook"><img
-                                    src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg"
-                                    alt="">
-                            </button>
+    <section class="about-us-cta">
+
+        <div class="about-us-cta-wrapper">
+
+            <div class="about-us-cta-left">
+
+                <div class="about-us-cta-left-wrap">
+
+                    <div class="about-us-cta-left-top">
+
+                        <h2>
+                            Let’s connect
+                        </h2>
+
+                    </div>
+
+                    <div class="about-us-cta-left-middle">
+
+                        <p class="about-us-cta-left-middle-title">
+                            <span>Phone</span>
+                            <span>+385 91 322 8444</span>
+                        </p>
+
+                        <p class="about-us-cta-left-middle-title">
+                            <span>Email</span>
+                            <span>prospekt@prospekt.hr</span>
+                        </p>
+
+                        <p class="about-us-cta-left-middle-title">
+                            <span>Address</span>
+                            <span>
+                                Prospekt Ltd <br>
+                                Drazice 138, 51 000 Rijeka <br>
+                                Croatia
+                            </span>
+                        </p>
+                    </div>
+
+                    <div class="about-us-cta-left-bottom">
+
+                        <div class="contact-hero-svg-wrapper">
+
+                            <div class="svg-holder">
+                                <button type="button" class="icon-white" aria-label="Facebook">
+                                    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg"
+                                        alt="">
+                                </button>
+                            </div>
+
+                            <div class="svg-holder">
+                                <button type="button" aria-label="Youtube" class="icon-white"><img
+                                        src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-youtube.svg"
+                                        alt="">
+                                </button>
+                            </div>
+
+                            <div class="svg-holder">
+                                <button type="button" aria-label="Whatsapp" class="icon-white"><img
+                                        src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-whatsapp.svg"
+                                        alt="">
+                                </button>
+                            </div>
+
                         </div>
 
-                        <div class="svg-holder">
-                            <button type="button" class="icon-white" aria-label="Youtube"><img
-                                    src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-youtube.svg"
-                                    alt="">
-                            </button>
-                        </div>
-                        <div class="svg-holder">
-                            <button type="button" class="icon-white" aria-label="Whatsapp"><img
-                                    src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-whatsapp.svg"
-                                    alt="">
-                            </button>
-                        </div>
+
                     </div>
+
                 </div>
+
             </div>
-        </div>
-        <div class="about-us-cta-right">
-            <div class="contact-form-wrapper">
-                <div class="contact-form">
-                    <div class="contact-form-top">
-                        <h2>We’d love to hear from you</h2>
-                    </div>
-                    <div class="contact-form-middle">
-                        <form class="form">
-                            <div class="form-row">
-                                <div class="input-wrapper"><input type="text" id="name" name="name" placeholder=" "
-                                        required><label for="name" class="label-text">Your Name</label></div>
-                                <div class="input-wrapper"><input type="email" id="email" name="email"
-                                        placeholder=" " required><label for="email" class="label-text">Email</label>
+
+            <div class="about-us-cta-right">
+
+                <div class="contact-form-wrapper">
+
+                    <div class="contact-form">
+
+                        <div class="contact-form-top">
+
+                            <h2>We’d love to hear from you</h2>
+
+                        </div>
+
+                        <div class="contact-form-middle">
+
+                            <form class="form">
+
+                                <div class="form-row">
+
+                                    <div class="input-wrapper">
+
+                                        <input type="text" id="name" name="name" placeholder=" " required>
+                                        <label for="name" class="label-text">Your Name</label>
+
+                                    </div>
+
+                                    <div class="input-wrapper">
+
+                                        <input type="email" id="email" name="email" placeholder=" " required>
+                                        <label for="email" class="label-text">Email</label>
+
+                                    </div>
+
                                 </div>
-                            </div>
-                            <div class="input-wrapper"><textarea id="message" name="message" placeholder=" "
-                                    required></textarea><label for="message" class="label-text">Message</label>
-                            </div>
 
-                            <div class="checkbox-group">
-                                <input type="checkbox" id="terms" name="terms" required>
-                                <label for="terms" class="label-text">I accept the <a href="terms.html" target="_blank">Terms and conditions</a>
-                                </label>
-                            </div>
-                        </form>
+                                <div class="input-wrapper">
+                                    <textarea id="message" name="message" placeholder=" " required></textarea>
+                                    <label for="message" class="label-text">Message</label>
+                                </div>
+
+                                <div class="checkbox-group">
+
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <label for="terms" class="label-text">
+                                        I accept the <a href="terms.html" target="_blank">Terms and conditions</a>
+                                    </label>
+
+                                </div>
+
+                            </form>
+
+
+                        </div>
+
+                        <div class="contact-form-bottom">
+
+                            <button type="submit" class="sendbtn" id="submitBtn" disabled>SEND</button>
+
+                        </div>
+
                     </div>
-                    <div class="contact-form-bottom"><button type="submit" class="sendbtn" id="submitBtn"
-                            disabled>SEND</button></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section> -->
 
-<div class="share-modal-overlay" id="shareModal">
-    <div class="share-modal">
-        <div class="share-modal-header">
-            <h3>Share this property</h3>
-            <button class="close-share" id="closeShare"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+            </div>
+
         </div>
-        <ul class="share-options">
-            <li id="copyLinkBtn">
-                <i class="fa-regular fa-copy"></i> <span>Copy link</span>
-            </li>
-            <li id="shareFacebookBtn">
-                <i class="fa-brands fa-facebook-f"></i> <span>Facebook</span>
-            </li>
-            <li id="shareTwitterBtn">
-                <i class="fa-brands fa-x-twitter"></i> <span>X (formerly Twitter)</span>
-            </li>
-        </ul>
-    </div>
-</div>
+
+    </section>
+
 
 <!-- <footer class="contact-footer-section">
 

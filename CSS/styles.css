@@ -972,89 +972,112 @@ li {
 
 .about-us-cta {
     width: 100%;
-    height: 120vh;
+    height: auto;
+    min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 2rem 1rem;
 }
 
 .about-us-cta-wrapper {
-    width: 83%;
-    height: 70vh;
+    width: 100%;
+    height: auto;
     display: flex;
-    gap: 1%;
+    flex-direction: column;
+    gap: 0.8rem;
 }
 
 .about-us-cta-left,
 .about-us-cta-right {
-    height: 70vh;
+    height: auto;
 }
 
 .about-us-cta-left {
-    width: 35%;
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 8px 80px 8px 8px;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 5rem;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
     background-color: #181D24;
 }
 
 .about-us-cta-right {
-    width: 64%;
-    border-radius: 8px 8px 8px 80px;
+    width: 100%;
+    border-bottom-right-radius: 5rem;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 0.5rem;
     background-color: #FFFFFF;
 }
 
 .about-us-cta-left-wrap {
-    width: 85%;
-    aspect-ratio: 1;
+    width: 90%;
     display: flex;
     flex-direction: column;
+    padding: 2rem 0;
+}
+
+.about-us-cta-left-top,
+.about-us-cta-left-middle,
+.about-us-cta-left-bottom {
+    width: 100%;
 }
 
 .about-us-cta-left-top {
     color: #F5E9D6;
     font-family: "Rufina", serif;
     font-weight: 700;
-    font-size: 28px;
-    line-height: 64px;
+    font-size: 1.75rem;
+    line-height: 1.2;
     letter-spacing: 1px;
-    height: 25%;
-    padding-top: 13px;
+    height: auto;
+    padding-top: 0;
 }
 
 .about-us-cta-left-middle {
-    height: 70%;
+    height: auto;
     color: #FFFFFF;
-    padding-top: 15px;
+    padding-top: 1rem;
+}
+
+.about-us-cta-left-bottom {
+    height: auto;
+    padding-top: 1.5rem;
 }
 
 .about-us-cta-left-middle-title {
     font-weight: 700;
     font-family: "Rufina", serif;
-    font-size: 18px;
+    font-size: 1.125rem;
+    line-height: 1.5;
+    letter-spacing: 1px;
     display: grid;
     grid-template-columns: max-content 1fr;
     align-items: start;
-    gap: 20px;
-    margin-bottom: 20px;
+    gap: 1rem;
+    margin-bottom: 1rem;
 }
 
 .about-us-cta-left-middle-title span:last-child {
     font-family: "Rufina", serif;
     font-weight: 400;
+    letter-spacing: normal;
     word-break: break-word;
 }
 
 .contact-hero-svg-wrapper {
     display: flex;
-    gap: 20px;
+    gap: 1.25rem;
 }
 
 .svg-holder {
     display: flex;
-    width: 27px;
-    height: 27px;
+    width: 1.6875rem;
+    height: 1.6875rem;
 }
 
 .svg-holder img {
@@ -1075,46 +1098,58 @@ li {
 .contact-form-wrapper {
     width: 100%;
     height: 100%;
+    border: none;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 8px 8px 80px 8px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 5rem;
 }
 
 .contact-form {
     width: 100%;
+    border: 2px solid black;
     height: 100%;
     background-color: #FFFFFF;
-    border-radius: 8px 8px 80px 8px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 5rem;
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    padding: 42px 0px 0px 70px;
-    border: 2px solid black;
+    gap: 0.625rem;
+    padding: 2rem 1.5rem;
 }
 
 .contact-form-top,
 .contact-form-middle,
 .contact-form-bottom {
-    width: 90%;
+    width: 100%;
+    height: auto;
 }
 
 .contact-form-top {
-    font-size: 26px;
+    font-size: 1.5rem;
     font-weight: 700;
     font-family: "Rufina", serif;
+    margin-bottom: 1rem;
 }
 
 .sendbtn {
     background-color: rgba(91, 101, 111, 1);
-    width: 137px;
-    height: 48px;
-    margin-top: 10px;
-    padding: 12px 20px;
-    border-radius: 0 10px 10px 10px;
-    color: #FFF;
-    font-size: 16px;
+    width: 100%;
+    height: 3rem;
+    margin-top: 1rem;
+    padding: 0.75rem 1.25rem;
+    border-top-right-radius: 0.625rem;
+    border-bottom-right-radius: 0.625rem;
+    border-bottom-left-radius: 0.625rem;
+    color: rgba(255, 255, 255, 1);
+    font-size: 1rem;
     font-family: "Raleway", sans-serif;
+    line-height: 1.5;
     font-weight: 600;
     border: none;
     cursor: pointer;
@@ -1131,14 +1166,14 @@ li {
 
 .form {
     width: 100%;
-    max-width: 900px;
+    max-width: 100%;
 }
 
 .form-row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    margin-bottom: 30px;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
 }
 
 .input-wrapper {
@@ -1149,18 +1184,19 @@ li {
 .input-wrapper input,
 .input-wrapper textarea {
     width: 100%;
-    padding: 0 0 8px 0;
+    padding: 0 0 0.5rem 0;
     border: none;
     border-bottom: 1px solid #888;
     outline: none;
-    font-size: 16px;
+    font-size: 1rem;
     background: transparent;
     color: #333;
+    border-radius: 0;
 }
 
 .input-wrapper textarea {
     resize: vertical;
-    min-height: 60px;
+    min-height: 3.75rem;
 }
 
 .input-wrapper label {
@@ -1168,7 +1204,7 @@ li {
     top: 0;
     left: 0;
     color: #777;
-    font-size: 16px;
+    font-size: 1rem;
     transition: 0.2s ease all;
     pointer-events: none;
 }
@@ -1177,32 +1213,51 @@ li {
 .input-wrapper input:not(:placeholder-shown)~label,
 .input-wrapper textarea:focus~label,
 .input-wrapper textarea:not(:placeholder-shown)~label {
-    top: -18px;
-    font-size: 12px;
+    top: -1.125rem;
+    font-size: 0.75rem;
     color: #888;
+}
+
+.input-wrapper input:focus,
+.input-wrapper textarea:focus {
+    border-bottom-color: #333;
 }
 
 .checkbox-group {
     display: flex;
     align-items: center;
-    font-size: 14px;
+    font-size: 0.875rem;
     color: #555;
-    margin-top: 10px;
+    margin-top: 0.625rem;
 }
 
 .checkbox-group input[type="checkbox"] {
-    margin-right: 10px;
+    margin-right: 0.625rem;
     cursor: pointer;
     accent-color: #555;
-    width: 16px;
-    height: 16px;
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+}
+
+.checkbox-group label {
+    cursor: pointer;
+}
+
+.checkbox-group a {
+    color: blue;
+    text-decoration: none;
+}
+
+.checkbox-group a:hover {
+    color: blue;
 }
 
 .label-text {
     font-family: "Raleway", sans-serif;
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: 500;
-    line-height: 24px;
+    line-height: 1.5;
 }
 
 .toast {
@@ -1437,7 +1492,7 @@ a {
     }
 }
 
-/* ===== VILLA HERO — tablet / desktop layers ===== */
+/* VILLA HERO */
 
 @media (min-width: 48rem) {
     .villa-hero-header {
@@ -1472,7 +1527,7 @@ a {
     }
 }
 
-/* ===== VILLA DETAILS — tablet / desktop layers ===== */
+/* VILLA DETAILS SECTION*/
 
 @media (min-width: 48rem) {
     .list-grid {
@@ -1509,7 +1564,6 @@ a {
 }
 
 @media (min-width: 48rem) {
-    /* availability: side-by-side calendar + booking (matches old ≥769 look) */
     .availability-layout {
         grid-template-columns: 2fr 1fr;
     }
@@ -1519,7 +1573,6 @@ a {
         top: 1.25rem;
     }
 
-    /* nav / day cells back to natural height on tablet-desktop */
     .nav-btn {
         min-width: 0;
         min-height: 0;
@@ -1537,7 +1590,6 @@ a {
         font-size: 0.8125rem;
     }
 
-    /* CTA back to the original hero treatment */
     .home-page-cta-image {
         height: 120vh;
         min-height: 0;
@@ -1547,5 +1599,128 @@ a {
 
     .home-page-cta-image br {
         display: inline;
+    }
+}
+
+/* CTA SECTION */
+
+@media (min-width: 768px) {
+    .about-us-cta-wrapper {
+        width: 83%;
+        max-width: 50rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .about-us-cta {
+        min-height: 100vh;
+        height: auto;
+        padding: 2rem 0;
+    }
+
+    .about-us-cta-wrapper {
+        width: 83%;
+        height: auto;
+        flex-direction: row;
+        align-items: stretch;
+        gap: 1%;
+        max-width: none;
+        margin: 0;
+    }
+
+    .about-us-cta-left,
+    .about-us-cta-right {
+        height: auto;
+    }
+
+    .about-us-cta-left {
+        width: 35%;
+        border-top-left-radius: 0.5rem;
+        border-top-right-radius: 5rem;
+        border-bottom-right-radius: 0.5rem;
+        border-bottom-left-radius: 0.5rem;
+    }
+
+    .about-us-cta-right {
+        width: 64%;
+        border-bottom-right-radius: 5rem;
+        border-top-left-radius: 0.5rem;
+        border-top-right-radius: 0.5rem;
+        border-bottom-left-radius: 0.5rem;
+    }
+
+    .about-us-cta-left-wrap {
+        width: 85%;
+        aspect-ratio: auto;
+        padding: 2.5rem 0;
+        justify-content: space-between;
+    }
+
+    .about-us-cta-left-top {
+        font-size: 1.75rem;
+        line-height: 2rem;
+        letter-spacing: 1px;
+        height: auto;
+        padding-top: 0;
+    }
+
+    .about-us-cta-left-middle {
+        height: auto;
+        padding-top: 1.5rem;
+    }
+
+    .about-us-cta-left-bottom {
+        height: auto;
+        padding-top: 2rem;
+    }
+
+    .about-us-cta-left-middle-title {
+        font-size: 1.125rem;
+        line-height: 1.5rem;
+        grid-template-columns: max-content 1fr;
+        gap: 1.25rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .contact-form-wrapper {
+        border-top-left-radius: 0.5rem;
+        border-top-right-radius: 0.5rem;
+        border-bottom-left-radius: 0.5rem;
+        border-bottom-right-radius: 5rem;
+    }
+
+    .contact-form {
+        padding: 2.5rem 2.5rem;
+        gap: 0.625rem;
+        border-top-left-radius: 0.5rem;
+        border-top-right-radius: 0.5rem;
+        border-bottom-left-radius: 0.5rem;
+        border-bottom-right-radius: 5rem;
+    }
+
+    .contact-form-top,
+    .contact-form-middle,
+    .contact-form-bottom {
+        width: 100%;
+        height: auto;
+    }
+
+    .contact-form-top {
+        font-size: 1.625rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .form {
+        max-width: 56.25rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        margin-bottom: 1.875rem;
+    }
+
+    .sendbtn {
+        width: 8.5625rem;
     }
 }
