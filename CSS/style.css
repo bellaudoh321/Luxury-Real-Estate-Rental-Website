@@ -1626,12 +1626,44 @@ li {
     gap: 1.5rem;
 }
 
-.our-regions-bottom-left,
+/* .our-regions-bottom-left,
 .our-regions-bottom-right {
     width: 100%;
     height: auto;
     aspect-ratio: 4 / 5;
     position: relative;
+} */
+
+/* Base — mobile */
+.our-regions-bottom-left,
+.our-regions-bottom-right {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.our-regions-bottom-left img,
+.our-regions-bottom-right img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.our-regions-bottom-left img {
+    border-top-left-radius: 0.1875rem;
+    border-top-right-radius: 5rem;
+    border-bottom-left-radius: 5rem;
+    border-bottom-right-radius: 0.1875rem;
+}
+
+.our-regions-bottom-right img {
+    border-top-left-radius: 5rem;
+    border-top-right-radius: 0.1875rem;
+    border-bottom-left-radius: 0.1875rem;
+    border-bottom-right-radius: 5rem;
+    transform: scaleX(-1);
 }
 
 .our-regions-bottom-left {
@@ -1641,7 +1673,7 @@ li {
     border-bottom-right-radius: 0.1875rem;
 }
 
-.our-regions-bottom-left img {
+/* .our-regions-bottom-left img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -1649,7 +1681,7 @@ li {
     border-top-right-radius: 5rem;
     border-bottom-left-radius: 5rem;
     border-bottom-right-radius: 0.1875rem;
-}
+} */
 
 .image-overlay-text {
     position: absolute;
@@ -1681,7 +1713,7 @@ li {
     border-bottom-right-radius: 5rem;
 }
 
-.our-regions-bottom-right img {
+/* .our-regions-bottom-right img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -1690,8 +1722,7 @@ li {
     border-bottom-left-radius: 0.1875rem;
     border-bottom-right-radius: 5rem;
     transform: scaleX(-1);
-}
-
+} */
 
 
 
@@ -2909,6 +2940,29 @@ body.modal-open {
         width: 47%;
     }
 }
+
+/* Tablet: same as before — just side by side */
+@media (min-width: 768px) {
+    .our-regions-bottom-left,
+    .our-regions-bottom-right {
+        width: 47%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .our-regions-bottom-left,
+    .our-regions-bottom-right {
+        height: 100%;
+    }
+
+    .our-regions-bottom-left img,
+    .our-regions-bottom-right img {
+        height: 100%;
+        aspect-ratio: auto;
+    }
+}
+
+/* End */
 
 @media (min-width: 1024px) {
     .our-regions {
