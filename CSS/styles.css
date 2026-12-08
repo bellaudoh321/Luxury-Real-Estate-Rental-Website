@@ -1491,21 +1491,6 @@ a {
     }
 }
 
-@media (max-width: 768px) {
-
-
-    .about-us-cta-wrapper {
-        flex-direction: column;
-        height: auto;
-    }
-
-    .about-us-cta-left,
-    .about-us-cta-right {
-        width: 100%;
-        height: auto;
-    }
-}
-
 /* VILLA HERO */
 
 @media (min-width: 48rem) {
@@ -1617,6 +1602,20 @@ a {
 }
 
 /* CTA SECTION */
+
+@media (max-width: 768px) {
+
+    .about-us-cta-wrapper {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .about-us-cta-left,
+    .about-us-cta-right {
+        width: 100%;
+        height: auto;
+    }
+}
 
 @media (min-width: 768px) {
     .about-us-cta-wrapper {
