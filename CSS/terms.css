@@ -23,8 +23,8 @@ body {
 .nav-bar-wrapper {
     width: 100%;
     display: flex;
-    padding-left: 7%;
-    padding-right: 7%;
+    padding-left: 4%;
+    padding-right: 4%;
     justify-content: space-between;
     align-items: center;
 }
