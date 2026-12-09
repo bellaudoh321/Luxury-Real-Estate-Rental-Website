@@ -2777,11 +2777,6 @@ body.modal-open {
     height: 50%;
 } */
 
-html,
-body {
-    max-width: 100%;
-    overflow-x: clip;
-}
 
     .home-hero-section-wrapper-top {
         gap: 0;
@@ -3380,4 +3375,10 @@ body {
     .contact-footer-section-wrapper-bottom-right-two {
         font-size: 0.875rem;
     }
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
 }

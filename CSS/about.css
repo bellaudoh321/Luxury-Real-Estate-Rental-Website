@@ -1255,3 +1255,9 @@ a {
         font-size: 0.875rem;
     }
 }
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
