@@ -8,10 +8,6 @@ body {
     font-size: 1rem;
 }
 
-/* =========================================================
-   HERO — mobile-first (320px base, layered up)
-   ========================================================= */
-
 .hero {
     position: relative;
     z-index: 1;
@@ -48,7 +44,6 @@ body {
     font-size: clamp(2rem, 6vw, 3.75rem);
     line-height: 1.2;
     text-transform: capitalize;
-    /* color: #FFFFFF; */
 }
 
 .hero__subtitle {
@@ -56,7 +51,6 @@ body {
     font-weight: 500;
     font-size: 1rem;
     line-height: 1.5rem;
-    /* color: #FFFFFF; */
 }
 
 .hero__search-container {
@@ -83,7 +77,6 @@ body {
     background: #FFFFFF;
     border-radius: 0.625rem;
     border-bottom: 0.3125rem solid rgba(201, 189, 171, 1);
-    /* box-shadow: 0px 20px 0px 0px rgba(24, 29, 36, 0.72); */
 }
 
 .hero__search-fields {
@@ -215,7 +208,6 @@ body {
     font-size: 1rem;
     line-height: 1.5rem;
     text-transform: uppercase;
-    /* color: rgba(245, 233, 214, 1); */
     cursor: pointer;
     padding: 0;
     margin-top: 0.1875rem;
@@ -764,9 +756,6 @@ body {
     background: rgba(75, 85, 95, 1);
 }
 
-/* =========================================================
-   HERO — 768px and up (2-col field grid, tablet)
-   ========================================================= */
 @media (min-width: 768px) {
     .hero__search-fields {
         display: grid;
@@ -787,9 +776,6 @@ body {
     }
 }
 
-/* =========================================================
-   HERO — 1024px and up (restores the original desktop layout)
-   ========================================================= */
 @media (min-width: 1024px) {
     .hero {
         gap: 4rem;
@@ -856,10 +842,6 @@ body {
         min-height: auto;
     }
 }
-
-/* =========================================================
-   VILLAS RESULTS — mobile-first
-   ========================================================= */
 
 .villas-results {
     position: relative;

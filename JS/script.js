@@ -33,31 +33,6 @@
   
 })();
 
-
-// document.addEventListener("DOMContentLoaded", () => {
-//   const hamburger = document.querySelector(".hamburger-menu");
-//   const navWrapper = document.querySelector(".navigations-wrapper");
-//   const navLinks = document.querySelectorAll(".navigations a");
-
-//   if (hamburger && navWrapper) {
-//     hamburger.addEventListener("click", () => {
-//       const isExpanded = hamburger.getAttribute("aria-expanded") === "true";
-//       hamburger.setAttribute("aria-expanded", !isExpanded);
-//       hamburger.classList.toggle("active");
-//       navWrapper.classList.toggle("active");
-//     });
-
-//     navLinks.forEach((link) => {
-//       link.addEventListener("click", () => {
-//         hamburger.setAttribute("aria-expanded", "false");
-//         hamburger.classList.remove("active");
-//         navWrapper.classList.remove("active");
-//       });
-//     });
-//   }
-// });
-
-
 document.addEventListener("DOMContentLoaded", () => {
   const backToTopBtn = document.getElementById("backToTop");
 
