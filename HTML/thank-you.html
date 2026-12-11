@@ -109,12 +109,12 @@
 
 
 <script>
-    const previousPage = sessionStorage.getItem('previousPage');
-    const backButton = document.querySelector('.btn');
-    
-    if (previousPage) {
-        backButton.href = previousPage;
-    }
+const previousPage = sessionStorage.getItem('previousPage');
+const backButton = document.querySelector('.btn');
+
+if (previousPage) {
+    backButton.href = previousPage + "#about-us-ctasect";
+}
 </script>
 </body>
 </html>
