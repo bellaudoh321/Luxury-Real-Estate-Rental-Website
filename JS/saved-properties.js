@@ -227,5 +227,5 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
-sessionStorage.setItem('previousPage', window.location.href);
+
 
