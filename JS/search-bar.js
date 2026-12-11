@@ -556,3 +556,5 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!e.target.closest(".hero__field")) closeAllDropdowns();
   });
 });
+
+sessionStorage.setItem('previousPage', window.location.href);

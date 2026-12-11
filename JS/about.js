@@ -60,3 +60,5 @@
   messageInput.addEventListener("input", checkFormStatus);
   termsCheckbox.addEventListener("change", checkFormStatus);
 })();
+
+sessionStorage.setItem('previousPage', window.location.href);

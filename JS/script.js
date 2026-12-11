@@ -388,3 +388,5 @@ document.addEventListener("DOMContentLoaded", () => {
     toggleSubmit();
   }
 });
+
+sessionStorage.setItem('previousPage', window.location.href);

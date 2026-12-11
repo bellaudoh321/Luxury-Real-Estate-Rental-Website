@@ -135,3 +135,5 @@ const villasData = {
         amenities: allAmenities, distances: standardDistances, kitchen: standardKitchen
     }
 };
+
+sessionStorage.setItem('previousPage', window.location.href);

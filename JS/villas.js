@@ -161,3 +161,4 @@ const villasData = {
     vinea: { name: "Villa Vinea", location: "Village", price: "€150", guests: 6, bedrooms: 3, bathrooms: 2, size: "140m²", amenities: allAmenities, distances: standardDistances, kitchen: standardKitchen }
 };
 
+sessionStorage.setItem('previousPage', window.location.href);

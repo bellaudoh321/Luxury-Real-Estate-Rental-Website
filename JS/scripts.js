@@ -332,3 +332,5 @@ document.addEventListener("DOMContentLoaded", () => {
     console.error("[villa-page] init failed:", err);
   }
 });
+
+sessionStorage.setItem('previousPage', window.location.href);
