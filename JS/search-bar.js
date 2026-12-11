@@ -558,3 +558,13 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 sessionStorage.setItem('previousPage', window.location.href);
+
+const form = document.getElementById('letsconnectform');
+const submitBtn = document.getElementById('submitBtn');
+
+form.addEventListener('submit', function() {
+  
+  submitBtn.classList.add('loading');
+  
+  submitBtn.disabled = true;
+});

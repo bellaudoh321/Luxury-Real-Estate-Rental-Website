@@ -894,6 +894,31 @@ body {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
+.sendbtn.loading {
+    color: transparent !important; 
+    pointer-events: none;
+    position: relative;
+}
+
+.sendbtn.loading::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    left: 50%;
+    margin-top: -10px;
+    margin-left: -10px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #ffffff;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
 @media (hover: hover) {
     .villas-results__card:hover {
         transform: translateY(-0.25rem);
