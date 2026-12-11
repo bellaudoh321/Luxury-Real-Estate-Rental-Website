@@ -357,7 +357,11 @@
 
                         <div class="contact-form-middle">
 
-                            <form class="form">
+                                                        <form class="form" id="letsconnectform" action="https://api.web3forms.com/submit" method="POST" autocomplete="on">
+                                
+                                <input type="hidden" name="access_key" value="ab6ea732-9303-48f8-a5bf-28c659f1d461">
+                                
+                                <input type="hidden" name="redirect" value="https://luxuryrealestateproject.vercel.app/HTML/thank-you.html">
 
                                 <div class="form-row">
 
@@ -398,7 +402,7 @@
 
                         <div class="contact-form-bottom">
 
-                            <button type="submit" class="sendbtn" id="submitBtn" disabled>SEND</button>
+                            <button type="submit" form="letsconnectform" class="sendbtn" id="submitBtn" disabled>SEND</button>
 
                         </div>
 
