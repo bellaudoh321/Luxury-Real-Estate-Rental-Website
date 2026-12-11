@@ -1196,7 +1196,7 @@
 
                         <div class="contact-form-middle">
 
-                            <form class="form">
+                            <form class="form" id="letsconnectform" action="https://formspree.io/f/xbgowerl" method="POST" autocomplete="on">
 
                                 <div class="form-row">
 
@@ -1229,6 +1229,8 @@
                                     </label>
 
                                 </div>
+                                
+                                <input type="hidden" name="_next" value="https://luxuryrealestateproject.vercel.app/HTML/thank-you.html">
 
                             </form>
 
@@ -1237,7 +1239,7 @@
 
                         <div class="contact-form-bottom">
 
-                            <button type="submit" class="sendbtn" id="submitBtn" disabled>SEND</button>
+                            <button type="submit" form="letsconnectform" class="sendbtn" id="submitBtn" disabled>SEND</button>
 
                         </div>
 
