@@ -224,6 +224,8 @@ li {
 
 .about-us-main-content-area-wrapper {
     width: 88%;
+    max-width: 37.5rem; 
+    margin: 0 auto;   
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -832,7 +834,7 @@ a {
     }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1024px) and (orientation: landscape) {
     .about-us-hero {
         padding: 4rem 0;
         height: auto;
@@ -919,7 +921,7 @@ a {
     }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1024px) and (orientation: landscape) {
     .about-us-main-content-area {
         min-height: 100vh;
         height: auto;
@@ -1095,6 +1097,7 @@ a {
     .about-us-cta-wrapper {
         width: 83%;
         height: auto;
+        max-width: none;
         flex-direction: row;
         align-items: stretch;
         gap: 1%;
