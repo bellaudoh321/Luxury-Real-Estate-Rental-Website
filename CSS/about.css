@@ -832,7 +832,7 @@ a {
     }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1024px) and (orientation: landscape) {
     .about-us-hero {
         padding: 4rem 0;
         height: auto;
@@ -919,11 +919,11 @@ a {
     }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1024px) and (orientation: landscape) {
     .about-us-main-content-area {
         min-height: 100vh;
         height: auto;
-        padding: 4rem 0;
+        padding: 4rem 0 8rem 0;
         align-items: flex-start; 
     }
 
@@ -935,7 +935,7 @@ a {
         grid-template-columns: 1fr 1fr;
         grid-template-rows: auto 1fr auto; 
         gap: 0;
-        margin: auto 0; 
+        
     }
 
     .about-us-main-content-area-left-top {
