@@ -1860,61 +1860,32 @@ li {
 
 .about-us-main-content-area {
     width: 100%;
-    height: 140vh;
     display: flex;
-    align-items: center;
     justify-content: center;
+    padding: 2rem 0;
 }
 
 .about-us-main-content-area-wrapper {
-    width: 83%;
-    height: 90vh;
-    display: flex;
-}
-
-.about-us-main-content-area-left,
-.about-us-main-content-area-right {
-    width: 50%;
-    height: 84.5vh;
-}
-
-.about-us-main-content-area-left {
+    width: 88%;
     display: flex;
     flex-direction: column;
-}
-
-.about-us-main-content-area-left-top,
-.about-us-main-content-area-left-middle,
-.about-us-main-content-area-left-bottom {
-    width: 100%;
+    gap: 1.5rem;
 }
 
 .about-us-main-content-area-left-top {
-    height: 12%;
     font-family: "Rufina", serif;
-    font-size: 28px;
+    text-align: center;
+    font-size: clamp(1.5rem, 6vw, 1.75rem);
 }
 
-.about-us-main-content-area-left-middle {
-    height: 82%;
-    font-weight: 500;
-    font-size: 14px;
-    line-height: 32px;
-    letter-spacing: 0%;
-    font-family: "Raleway", sans-serif;
-}
-
-.about-us-main-content-area-left-bottom {
-    height: 6%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #DFE3E7;
-    font-family: "Rufina", serif;
+.about-us-main-content-area-left-top h1 {
+    margin: 0;
 }
 
 .about-us-main-content-area-right {
     position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1.1;
 }
 
 .imageleft {
@@ -1924,9 +1895,10 @@ li {
     width: 55%;
     height: 75%;
     object-fit: cover;
-    border-bottom-left-radius: 60px;
+    border: 0.375rem solid #ffffff;
+    border-bottom-left-radius: 3.75rem;
     z-index: 2;
-    border: 6px solid #ffffff;
+    box-sizing: border-box;
 }
 
 .imageright {
@@ -1934,10 +1906,33 @@ li {
     top: 12%;
     right: 0;
     width: 75%;
-    height: 92%;
+    height: 88%;
     object-fit: cover;
-    border-top-right-radius: 60px;
+    border-top-right-radius: 3.75rem;
     z-index: 1;
+}
+
+.about-us-main-content-area-left-middle {
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.8;
+    letter-spacing: 0;
+    font-family: "Raleway", sans-serif;
+}
+
+.about-us-main-content-area-left-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.75rem 1rem;
+    text-align: center;
+    background-color: #DFE3E7;
+    font-family: "Rufina", serif;
+}
+
+.about-us-main-content-area-left-bottom p {
+    margin: 0;
 }
 
 .home-page-cta-image {
@@ -3172,6 +3167,86 @@ body.modal-open {
 
     .become-a-host-top-down {
         font-size: 3.25rem;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+    .about-us-main-content-area {
+        padding: 3rem 0;
+    }
+    
+    .about-us-main-content-area-wrapper {
+        width: 86%;
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .about-us-main-content-area-left-top {
+        font-size: 2.25rem;
+    }
+    
+    .about-us-main-content-area-left-middle {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+    
+    .about-us-main-content-area-right {
+        height: auto;
+        aspect-ratio: 1 / 1.1;
+    }
+}
+
+@media (min-width: 1024px) and (orientation: landscape) {
+    .about-us-main-content-area {
+        min-height: 100vh;
+        height: auto;
+        padding: 4rem 0 12rem 0;
+        align-items: flex-start;
+    }
+    
+    .about-us-main-content-area-wrapper {
+        width: 83%;
+        min-height: 70vh;
+        height: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto 1fr auto;
+        gap: 0;
+    }
+    
+    .about-us-main-content-area-left-top {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 1.75rem;
+        text-align: left;
+        margin-bottom: 1rem;
+    }
+    
+    .about-us-main-content-area-left-middle {
+        grid-column: 1;
+        grid-row: 2;
+        font-size: 0.875rem;
+        line-height: 2rem;
+        padding-right: 2rem;
+        overflow-wrap: break-word;
+    }
+    
+    .about-us-main-content-area-left-bottom {
+        grid-column: 1;
+        grid-row: 3;
+        min-height: 0;
+        padding: 1.5rem 0 0 0;
+        margin-top: 1rem;
+    }
+    
+    .about-us-main-content-area-right {
+        grid-column: 2;
+        grid-row: 1 / 4;
+        height: 100%;
+        min-height: 450px;
     }
 }
 
