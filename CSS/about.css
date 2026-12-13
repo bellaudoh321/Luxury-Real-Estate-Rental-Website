@@ -263,7 +263,7 @@ li {
     top: 12%;
     right: 0;
     width: 75%;
-    height: 92%;
+    height: 88%;
     object-fit: cover;
     border-top-right-radius: 3.75rem;
     z-index: 1;
@@ -924,7 +924,7 @@ a {
         min-height: 100vh;
         height: auto;
         padding: 4rem 0;
-        align-items: center;
+        align-items: flex-start; 
     }
 
     .about-us-main-content-area-wrapper {
@@ -935,6 +935,7 @@ a {
         grid-template-columns: 1fr 1fr;
         grid-template-rows: auto 1fr auto; 
         gap: 0;
+        margin: auto 0; 
     }
 
     .about-us-main-content-area-left-top {
