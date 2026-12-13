@@ -923,7 +923,7 @@ a {
     .about-us-main-content-area {
         min-height: 100vh;
         height: auto;
-        padding: 4rem 0 8rem 0;
+        padding: 4rem 0 16rem 0;
         align-items: flex-start; 
     }
 
